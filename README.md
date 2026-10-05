@@ -6,7 +6,7 @@ A content-first WordPress block theme for writers, publishers, and review sites.
 
 Osmium is built for people who write for a living and sell through what they write. The design lives in `theme.json` and the layout lives in patterns, so the theme ships no JavaScript of its own and about 8 KB of CSS. Reading comes first: the article measure, the type scale, and the spacing rhythm got more attention than the homepage.
 
-Status: in development, working toward a 1.0 submission to the WordPress.org theme directory.
+Status: 0.4.3 prepared locally for WordPress.org submission.
 
 ## Requirements
 
@@ -21,7 +21,7 @@ Status: in development, working toward a 1.0 submission to the WordPress.org the
 
 - **22 templates.** The full hierarchy: index, home, front page, single, page, archive, category, tag, date, author, search, 404, privacy policy, and attachment. Plus eight you can pick per post or page: post with sidebar, post with cover header, post with split header, page without a title, page with sidebar, wide page, landing page, and blank canvas.
 - **11 template parts.** Default, centered, and minimal headers; default, columns, and minimal footers; post meta, author box, related posts, sidebar, and comments.
-- **128 patterns in eleven groups:** Openers, Post lists, Content, Article kit, Review kit, Sidebar, Pages, Full Pages, Post layouts, Headers, and Footers. Full Pages are complete pages from four sample sites: an author, a book review blog, a bookshop, and a literary magazine. Post layouts give a new post a starting structure for a review, a roundup, a how-to guide, a comparison, an interview, a news post, or an essay.
+- **138 bundled patterns:** 128 available in the inserter across eleven groups (Openers, Post lists, Content, Article kit, Review kit, Sidebar, Pages, Full Pages, Post layouts, Headers, and Footers), plus 10 internal patterns used by the theme's templates. Full Pages are complete pages from four sample sites: an author, a book review blog, a bookshop, and a literary magazine. Post layouts give a new post a starting structure for a review, a roundup, a how-to guide, a comparison, an interview, a news post, or an essay.
 - **A review kit of eighteen:** verdict, score, at a glance, pros and cons, spec table, comparison table, best-for cards, top picks, roundup pick, alternatives, plan comparison, how it was tested, buyer's checklist, deal strip, product call to action, final verdict, disclosure note, and tabbed details.
 - **Six designs.** Editorial is the default. Paper is warm and serif-led for essays. Signal is cool and card-led for review sites. Midnight, Graphite, and Espresso are dark and keep dark sections dark. There are also five palettes (Ink, Moss, Plum, Harbor, Rose) and four type presets, all on the same two fonts.
 - **Six section styles and six block styles**, so patterns stay core blocks instead of carrying custom CSS.
@@ -72,11 +72,11 @@ Osmium bundles two typefaces under the SIL Open Font License, version 1.1.
 
 Their license text ships alongside the font files in `theme/assets/fonts`.
 
-The pattern images in `theme/assets/images` were generated for Osmium and are released under the same license as the theme. There are twelve abstract images. For the Full Pages patterns there are also ten book covers, three magazine covers, and two bookshop shelves. The books, people, and publishers on them are fictional.
+The theme screenshot and the pattern images in `theme/assets/images` were made for Osmium and are licensed under GPLv3 (GPL-3.0-only). Their full license text ships in `theme/licenses/GPL-3.0.txt`; `theme/readme.txt` lists every asset with its copyright, license, and source. There are twelve abstract images. For the Full Pages patterns there are also ten book covers, three magazine covers, and two bookshop shelves. The books, people, and publishers on them are fictional.
 
 ## Support This Project
 
-Osmium gives writers, publishers and review sites a free and open source block theme with 128 patterns, an 18-piece review kit built from core blocks and no JavaScript of its own. I'm working toward a 1.0 submission to the WordPress.org theme directory and every template has to pass axe-core with zero WCAG A and AA violations at desktop and mobile widths.
+Osmium gives writers, publishers and review sites a free and open source block theme with 138 patterns, an 18-piece review kit built from core blocks and no JavaScript of its own. I'm working toward a 1.0 submission to the WordPress.org theme directory and every template has to pass axe-core with zero WCAG A and AA violations at desktop and mobile widths.
 
 If the review kit gave your posts verdicts, scores and comparison tables that keep working after a theme switch, you can buy me a coffee.
 

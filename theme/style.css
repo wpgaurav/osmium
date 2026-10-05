@@ -3,14 +3,15 @@ Theme Name: Osmium
 Theme URI: https://gauravtiwari.org/product/osmium/
 Author: Gaurav Tiwari
 Author URI: https://gauravtiwari.org
-Description: A content-first block theme for writers, publishers, and review sites. Osmium puts the design in theme.json and the layout in patterns, so it ships no JavaScript of its own and stays out of the way of your words. Includes 22 templates, 128 patterns with a full review kit and pages from four sample sites, and six designs that restyle every one of them.
+Description: A content-first block theme for writers, publishers, and review sites. Osmium puts the design in theme.json and the layout in patterns, so it ships no JavaScript of its own and stays out of the way of your words. Includes 22 templates, 138 patterns with a full review kit and pages from four sample sites, and six designs that restyle every one of them.
 Requires at least: 7.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Version: 0.4.2
+Version: 0.4.3
 License: GNU General Public License v2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: osmium
+Domain Path: /languages
 Tags: blog, news, one-column, two-columns, right-sidebar, block-patterns, full-site-editing, style-variations, block-styles, custom-colors, custom-logo, custom-menu, editor-style, featured-images, full-width-template, threaded-comments, translation-ready, wide-blocks
 */
 
@@ -24,28 +25,6 @@ Tags: blog, news, one-column, two-columns, right-sidebar, block-patterns, full-s
    It reads the primary preset, so every style variation gets its own ring. */
 :root {
 	--osmium-focus-ring: var(--wp--preset--color--primary, currentColor);
-}
-
-a:focus-visible,
-button:focus-visible,
-input:focus-visible,
-textarea:focus-visible,
-select:focus-visible,
-summary:focus-visible,
-details:focus-visible,
-[tabindex]:focus-visible,
-.wp-block-navigation a:focus-visible,
-.wp-block-button__link:focus-visible {
-	outline: 2px solid var(--osmium-focus-ring);
-	outline-offset: 2px;
-	border-radius: 2px;
-}
-
-/* Inputs sit inside the element box, so an offset ring would clip. */
-input:focus-visible,
-textarea:focus-visible,
-select:focus-visible {
-	outline-offset: 0;
 }
 
 /* Top-level template sections sit flush against each other. The root block gap
@@ -107,6 +86,22 @@ textarea {
 	opacity: 1;
 }
 
+/* Balanced headings, pretty paragraphs. Progressive: browsers without support
+   simply ignore these. */
+h1,
+h2,
+h3,
+.wp-block-post-title,
+.wp-block-site-title {
+	text-wrap: balance;
+}
+
+p,
+li,
+figcaption {
+	text-wrap: pretty;
+}
+
 /* The Categories block renders a bulleted list. In a sidebar or footer it sits
    next to other link lists that carry no bullets, and the markers read as noise
    rather than structure. The list stays a list for a screen reader. */
@@ -163,22 +158,6 @@ textarea {
 	overflow-wrap: break-word;
 }
 
-/* Balanced headings, pretty paragraphs. Progressive: browsers without support
-   simply ignore these. */
-h1,
-h2,
-h3,
-.wp-block-post-title,
-.wp-block-site-title {
-	text-wrap: balance;
-}
-
-p,
-li,
-figcaption {
-	text-wrap: pretty;
-}
-
 /* Media never overflows its container. */
 img,
 video,
@@ -188,8 +167,31 @@ svg {
 	height: auto;
 }
 
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+summary:focus-visible,
+details:focus-visible,
+[tabindex]:focus-visible,
+.wp-block-navigation a:focus-visible,
+.wp-block-button__link:focus-visible {
+	outline: 2px solid var(--osmium-focus-ring);
+	outline-offset: 2px;
+	border-radius: 2px;
+}
+
+/* Inputs sit inside the element box, so an offset ring would clip. */
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+	outline-offset: 0;
+}
+
 /* Respect the reader's motion preference. */
 @media (prefers-reduced-motion: reduce) {
+
 	*,
 	*::before,
 	*::after {
@@ -202,6 +204,7 @@ svg {
 
 /* Print: drop the furniture, keep the article. */
 @media print {
+
 	.wp-block-template-part[class*="header"],
 	.wp-block-template-part[class*="footer"],
 	.wp-block-navigation,

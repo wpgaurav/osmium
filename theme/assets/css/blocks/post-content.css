@@ -1,0 +1,17 @@
+/* Keep classic and block preformatted text inside its reading column. */
+.wp-block-post-content pre {
+	overflow-wrap: anywhere;
+	white-space: pre-wrap;
+}
+
+/* Classic captions have inline widths; constrain the wrapper, not just images. */
+.wp-block-post-content .wp-caption {
+	max-width: 100%;
+}
+
+/* Contain a final floated image before comments or the footer begins. */
+.wp-block-post-content::after {
+	clear: both;
+	content: "";
+	display: table;
+}

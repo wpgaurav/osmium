@@ -1,0 +1,6053 @@
+# Copyright (C) 2026 Gaurav Tiwari
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Osmium 0.4.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/osmium\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-10-02T23:57:41+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: osmium\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "Osmium"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://gauravtiwari.org/product/osmium/"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "A content-first block theme for writers, publishers, and review sites. Osmium puts the design in theme.json and the layout in patterns, so it ships no JavaScript of its own and stays out of the way of your words. Includes 22 templates, 138 patterns with a full review kit and pages from four sample sites, and six designs that restyle every one of them."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Gaurav Tiwari"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://gauravtiwari.org"
+msgstr ""
+
+#: functions.php:83
+msgctxt "Block pattern category"
+msgid "Osmium: Pages"
+msgstr ""
+
+#: functions.php:84
+msgid "Full page layouts you can drop into a new page and edit."
+msgstr ""
+
+#: functions.php:87
+msgctxt "Block pattern category"
+msgid "Osmium: Full Pages"
+msgstr ""
+
+#: functions.php:88
+msgid "Complete pages from four sample sites: an author, a book review blog, a bookshop, and a literary magazine."
+msgstr ""
+
+#: functions.php:91
+msgctxt "Block pattern category"
+msgid "Osmium: Openers"
+msgstr ""
+
+#: functions.php:92
+msgid "The first thing on a page: statements, splits, and signup bands."
+msgstr ""
+
+#: functions.php:95
+msgctxt "Block pattern category"
+msgid "Osmium: Content"
+msgstr ""
+
+#: functions.php:96
+msgid "Sections for building out a page: post lists, features, quotes, FAQs, and calls to action."
+msgstr ""
+
+#: functions.php:99
+msgctxt "Block pattern category"
+msgid "Osmium: Review kit"
+msgstr ""
+
+#: functions.php:100
+msgid "Verdicts, pros and cons, comparison tables, and product calls to action."
+msgstr ""
+
+#: functions.php:103
+msgctxt "Block pattern category"
+msgid "Osmium: Post lists"
+msgstr ""
+
+#: functions.php:104
+msgid "Grids, lists, and magazine layouts that pull in your posts."
+msgstr ""
+
+#: functions.php:107
+msgctxt "Block pattern category"
+msgid "Osmium: Article kit"
+msgstr ""
+
+#: functions.php:108
+msgid "Pieces that go inside an article: takeaways, contents, callouts, steps, and asides."
+msgstr ""
+
+#: functions.php:111
+msgctxt "Block pattern category"
+msgid "Osmium: Sidebar"
+msgstr ""
+
+#: functions.php:112
+msgid "Compact blocks sized for a sidebar or a narrow column."
+msgstr ""
+
+#: functions.php:115
+msgctxt "Block pattern category"
+msgid "Osmium: Post layouts"
+msgstr ""
+
+#: functions.php:116
+msgid "Starting structures for a new post: reviews, roundups, how-to guides, comparisons, and more."
+msgstr ""
+
+#: functions.php:119
+msgctxt "Block pattern category"
+msgid "Osmium: Headers"
+msgstr ""
+
+#: functions.php:120
+msgid "Site headers you can swap into the header template part."
+msgstr ""
+
+#: functions.php:123
+msgctxt "Block pattern category"
+msgid "Osmium: Footers"
+msgstr ""
+
+#: functions.php:124
+msgid "Site footers you can swap into the footer template part."
+msgstr ""
+
+#: patterns/article-author-note.php
+msgctxt "Pattern title"
+msgid "Note from the author"
+msgstr ""
+
+#: patterns/article-author-note.php
+msgctxt "Pattern description"
+msgid "A short personal note with a small photo and a signature. Good for explaining a change of mind or how a piece came together."
+msgstr ""
+
+#: patterns/article-author-note.php:22
+msgid "I rewrote this review twice. The first draft liked the keyboard more than I did by the sixth week, so the score came down half a point."
+msgstr ""
+
+#: patterns/article-author-note.php:26
+msgid "Maya Reyes, editor"
+msgstr ""
+
+#: patterns/article-code.php
+msgctxt "Pattern title"
+msgid "Code sample"
+msgstr ""
+
+#: patterns/article-code.php
+msgctxt "Pattern description"
+msgid "A few terminal commands with one line of setup before them and a short note on what they do after."
+msgstr ""
+
+#: patterns/article-code.php:16
+msgid "If you manage the site from a terminal, these three commands take a fresh install to the setup this guide uses."
+msgstr ""
+
+#: patterns/article-code.php:24
+msgid "Run them from the site root. The last line sets 12 posts per page, which fills a three-column grid with no gap at the end."
+msgstr ""
+
+#: patterns/article-definition.php
+msgctxt "Pattern title"
+msgid "Definition"
+msgstr ""
+
+#: patterns/article-definition.php
+msgctxt "Pattern description"
+msgid "An outlined box that defines a term in one paragraph and then shows it working in a short example."
+msgstr ""
+
+#: patterns/article-definition.php:17
+msgid "What expected value means"
+msgstr ""
+
+#: patterns/article-definition.php:21
+msgid "Expected value is the average result of a choice if you could make it many times over: each possible outcome multiplied by its chance, then added together."
+msgstr ""
+
+#: patterns/article-definition.php:25
+msgid "Example:"
+msgstr ""
+
+#: patterns/article-definition.php:25
+msgid "A $5 raffle ticket with a 1 in 100 chance at $300 has an expected payout of $3. On average, each ticket loses $2."
+msgstr ""
+
+#: patterns/article-image-compare.php
+msgctxt "Pattern title"
+msgid "Before and after images"
+msgstr ""
+
+#: patterns/article-image-compare.php
+msgctxt "Pattern description"
+msgid "Two square images side by side with before and after captions. They stay side by side on phones so the comparison still works."
+msgstr ""
+
+#: patterns/article-image-compare.php:18
+msgid "Before"
+msgstr ""
+
+#: patterns/article-image-compare.php:24
+msgid "After"
+msgstr ""
+
+#: patterns/article-inline-newsletter.php
+msgctxt "Pattern title"
+msgid "Newsletter signup in an article"
+msgstr ""
+
+#: patterns/article-inline-newsletter.php
+msgctxt "Pattern description"
+msgid "A newsletter prompt that sits between paragraphs of an article without taking over the page. Point the button at your signup form."
+msgstr ""
+
+#: patterns/article-inline-newsletter.php:17
+msgid "Get the next review by email"
+msgstr ""
+
+#: patterns/article-inline-newsletter.php:21
+msgid "One email on Sunday with what I tested that week and what I sent back."
+msgstr ""
+
+#: patterns/article-inline-newsletter.php:26
+#: patterns/footer-newsletter.php:27
+#: patterns/header-with-cta.php:28
+#: patterns/hero-newsletter.php:26
+#: patterns/page-start-here.php:78
+#: patterns/sidebar-newsletter.php:26
+msgid "Subscribe"
+msgstr ""
+
+#: patterns/article-inline-newsletter.php:31
+msgid "No tracking pixels. Every email has a one-click unsubscribe."
+msgstr ""
+
+#: patterns/article-key-takeaways.php
+msgctxt "Pattern title"
+msgid "Key takeaways"
+msgstr ""
+
+#: patterns/article-key-takeaways.php
+msgctxt "Pattern description"
+msgid "Four points a skimming reader can leave with. Put it right after the introduction."
+msgstr ""
+
+#: patterns/article-key-takeaways.php:17
+msgid "Key takeaways"
+msgstr ""
+
+#: patterns/article-key-takeaways.php:22
+msgid "The Keychron K3 is the best pick for most people at $99"
+msgstr ""
+
+#: patterns/article-key-takeaways.php:26
+msgid "Battery lasted 11 days in daily use, three short of the claim"
+msgstr ""
+
+#: patterns/article-key-takeaways.php:30
+msgid "At 38 dB it is quiet enough for a shared room"
+msgstr ""
+
+#: patterns/article-key-takeaways.php:34
+msgid "If you need a numpad, get the Lumen Pro instead"
+msgstr ""
+
+#: patterns/article-note.php
+msgctxt "Pattern title"
+msgid "Note"
+msgstr ""
+
+#: patterns/article-note.php
+msgctxt "Pattern description"
+msgid "A highlighted aside for a detail the reader should not miss but that does not need its own section."
+msgstr ""
+
+#: patterns/article-note.php:17
+msgid "Note:"
+msgstr ""
+
+#: patterns/article-note.php:17
+msgid "Every battery figure on this page was measured with the backlight off. With it on, expect roughly half."
+msgstr ""
+
+#: patterns/article-pullquote.php
+msgctxt "Pattern title"
+msgid "Pull quote"
+msgstr ""
+
+#: patterns/article-pullquote.php
+msgctxt "Pattern description"
+msgid "A pull quote with a citation for the one line in the article worth repeating."
+msgstr ""
+
+#: patterns/article-pullquote.php:16
+msgid "I stopped noticing the keyboard in the second week, which is the best thing I can say about one."
+msgstr ""
+
+#: patterns/article-pullquote.php:16
+msgid "Maya Reyes, after six weeks with the K3"
+msgstr ""
+
+#: patterns/article-read-next.php
+msgctxt "Pattern title"
+msgid "Read next"
+msgstr ""
+
+#: patterns/article-read-next.php
+msgctxt "Pattern description"
+msgid "One link to the newest post with a short excerpt, for the end of an article. It updates itself as you publish."
+msgstr ""
+
+#: patterns/article-read-next.php:17
+msgid "Read next"
+msgstr ""
+
+#: patterns/article-read-next.php:31
+msgid "Nothing else is published yet. The newest post will show up here once there is one."
+msgstr ""
+
+#: patterns/article-steps.php
+msgctxt "Pattern title"
+msgid "Numbered steps"
+msgstr ""
+
+#: patterns/article-steps.php
+msgctxt "Pattern description"
+msgid "Numbered steps with the number inside each heading, so the order survives when a reader skims."
+msgstr ""
+
+#: patterns/article-steps.php:17
+msgid "How to set it up"
+msgstr ""
+
+#: patterns/article-steps.php:22
+msgid "1. Install the theme"
+msgstr ""
+
+#: patterns/article-steps.php:26
+msgid "In the dashboard, go to Appearance, then Themes, and search for Osmium. Install it, then select Activate."
+msgstr ""
+
+#: patterns/article-steps.php:32
+msgid "2. Pick a style variation"
+msgstr ""
+
+#: patterns/article-steps.php:36
+msgid "Open the Site Editor, choose Styles, and try each palette. Every pattern restyles with it, so nothing needs redoing later."
+msgstr ""
+
+#: patterns/article-steps.php:42
+msgid "3. Add your first review"
+msgstr ""
+
+#: patterns/article-steps.php:46
+msgid "Create a post and open the pattern inserter. The review patterns hold the score box, the spec table, and the verdict."
+msgstr ""
+
+#: patterns/article-toc.php
+msgctxt "Pattern title"
+msgid "Table of contents"
+msgstr ""
+
+#: patterns/article-toc.php
+msgctxt "Pattern description"
+msgid "An outlined box of jump links to the sections below. Give each section heading an HTML anchor that matches its link."
+msgstr ""
+
+#: patterns/article-toc.php:17
+msgid "In this article"
+msgstr ""
+
+#: patterns/article-toc.php:22
+#: patterns/page-work-with-me.php:75
+msgid "How it works"
+msgstr ""
+
+#: patterns/article-toc.php:26
+msgid "What it costs"
+msgstr ""
+
+#: patterns/article-toc.php:30
+msgid "Setting it up"
+msgstr ""
+
+#: patterns/article-toc.php:34
+msgid "What does not work"
+msgstr ""
+
+#: patterns/article-toc.php:38
+#: patterns/review-final-verdict.php:17
+msgid "The verdict"
+msgstr ""
+
+#: patterns/article-warning.php
+msgctxt "Pattern title"
+msgid "Warning"
+msgstr ""
+
+#: patterns/article-warning.php
+msgctxt "Pattern description"
+msgid "An outlined box with a heavier left rule for something the reader should do before going further."
+msgstr ""
+
+#: patterns/article-warning.php:17
+msgid "Before you start:"
+msgstr ""
+
+#: patterns/article-warning.php:17
+msgid "Back up the site. Switching themes keeps your posts and pages, but widgets and menu placements from the old theme may not carry over."
+msgstr ""
+
+#: patterns/author-intro.php
+msgctxt "Pattern title"
+msgid "Author introduction"
+msgstr ""
+
+#: patterns/author-intro.php
+msgctxt "Pattern description"
+msgid "A short standing introduction for the person behind the site. Drop it under an article or at the top of an about page."
+msgstr ""
+
+#: patterns/author-intro.php:22
+msgid "Who writes this"
+msgstr ""
+
+#: patterns/author-intro.php:26
+msgid "I build WordPress plugins and write about the tools I actually use. Every review here is paid for out of my own pocket, and the section on what does not work is never skipped."
+msgstr ""
+
+#: patterns/author-intro.php:30
+msgid "More about me"
+msgstr ""
+
+#: patterns/callout.php
+msgctxt "Pattern title"
+msgid "Callout note"
+msgstr ""
+
+#: patterns/callout.php
+msgctxt "Pattern description"
+msgid "A short aside inside an article, for a correction, a caveat, or a disclosure that would break the flow if it sat in a paragraph."
+msgstr ""
+
+#: patterns/callout.php:17
+msgid "Worth knowing"
+msgstr ""
+
+#: patterns/callout.php:21
+msgid "Say the thing a reader would be annoyed to discover later. A caveat, a correction, or how the link below pays for the site."
+msgstr ""
+
+#: patterns/category-strip.php
+msgctxt "Pattern title"
+msgid "Category strip"
+msgstr ""
+
+#: patterns/category-strip.php
+msgctxt "Pattern description"
+msgid "A row of category links with post counts, built on the Terms Query block so it stays current on its own."
+msgstr ""
+
+#: patterns/category-strip.php:17
+#: patterns/hero-topics.php:29
+#: patterns/hidden-404.php:27
+#: patterns/hidden-search-results.php:37
+msgid "Browse by topic"
+msgstr ""
+
+#: patterns/compare-columns.php
+msgctxt "Pattern title"
+msgid "Two columns compared"
+msgstr ""
+
+#: patterns/compare-columns.php
+msgctxt "Pattern description"
+msgid "Two outlined columns side by side for what changed and what did not, such as a product revision or a site redesign."
+msgstr ""
+
+#: patterns/compare-columns.php:17
+msgid "Version 2 against the original"
+msgstr ""
+
+#: patterns/compare-columns.php:23
+msgid "What changed"
+msgstr ""
+
+#: patterns/compare-columns.php:28
+msgid "USB-C charging replaces the old barrel plug"
+msgstr ""
+
+#: patterns/compare-columns.php:32
+msgid "The price went from $99 to $129"
+msgstr ""
+
+#: patterns/compare-columns.php:36
+msgid "Battery life fell from 11 days to 8 in my testing"
+msgstr ""
+
+#: patterns/compare-columns.php:43
+msgid "What stayed the same"
+msgstr ""
+
+#: patterns/compare-columns.php:48
+msgid "The switches, and how quietly they type"
+msgstr ""
+
+#: patterns/compare-columns.php:52
+msgid "The layout, down to the function row"
+msgstr ""
+
+#: patterns/compare-columns.php:56
+msgid "Still no numpad, and still no plan for one"
+msgstr ""
+
+#: patterns/contact-details.php
+msgctxt "Pattern title"
+msgid "Contact details"
+msgstr ""
+
+#: patterns/contact-details.php
+msgctxt "Pattern description"
+msgid "How to reach you, when you answer, and where else you post, in three short columns with social links."
+msgstr ""
+
+#: patterns/contact-details.php:17
+msgid "Get in touch"
+msgstr ""
+
+#: patterns/contact-details.php:23
+#: patterns/full-magazine-home.php:208
+msgid "Email"
+msgstr ""
+
+#: patterns/contact-details.php:27
+msgid "Write to hello@example.com. I answer within two working days."
+msgstr ""
+
+#: patterns/contact-details.php:33
+msgid "Office hours"
+msgstr ""
+
+#: patterns/contact-details.php:37
+msgid "Tuesday to Thursday, 9 am to 1 pm Eastern. Calls by appointment only."
+msgstr ""
+
+#: patterns/contact-details.php:43
+#: patterns/footer-columns.php:40
+msgid "Elsewhere"
+msgstr ""
+
+#: patterns/contact-details.php:47
+msgid "Short notes between reviews, and the odd photo of a very messy desk."
+msgstr ""
+
+#: patterns/cta-band.php
+msgctxt "Pattern title"
+msgid "Call to action band"
+msgstr ""
+
+#: patterns/cta-band.php
+msgctxt "Pattern description"
+msgid "A full-width dark band with one heading, one line of support, and one button. Uses the Dark section style, so every palette restyles it."
+msgstr ""
+
+#: patterns/cta-band.php:17
+msgid "Every tool on this page is one I pay for."
+msgstr ""
+
+#: patterns/cta-band.php:21
+msgid "The full list, with what each one costs and what I would drop first."
+msgstr ""
+
+#: patterns/cta-band.php:26
+msgid "See the stack"
+msgstr ""
+
+#: patterns/events-list.php
+msgctxt "Pattern title"
+msgid "Upcoming events"
+msgstr ""
+
+#: patterns/events-list.php
+msgctxt "Pattern description"
+msgid "Three upcoming dates, each with the place and a link to reserve a seat. Remove a row once its date has passed."
+msgstr ""
+
+#: patterns/events-list.php:17
+msgid "Upcoming events"
+msgstr ""
+
+#: patterns/events-list.php:23
+#: patterns/full-author-home.php:216
+msgid "October 8, 2026"
+msgstr ""
+
+#: patterns/events-list.php:27
+msgid "Portland, Oregon. A reading and open questions at Longhand Books, 7 pm."
+msgstr ""
+
+#: patterns/events-list.php:32
+msgid "Save a seat for October 8, 2026"
+msgstr ""
+
+#: patterns/events-list.php:39
+#: patterns/full-author-home.php:248
+msgid "November 12, 2026"
+msgstr ""
+
+#: patterns/events-list.php:43
+msgid "Online. A one-hour workshop on writing reviews that name their limits."
+msgstr ""
+
+#: patterns/events-list.php:48
+msgid "Save a seat for November 12, 2026"
+msgstr ""
+
+#: patterns/events-list.php:55
+msgid "January 21, 2027"
+msgstr ""
+
+#: patterns/events-list.php:59
+msgid "Leeds, United Kingdom. A meetup for newsletter writers at Calder Street Library."
+msgstr ""
+
+#: patterns/events-list.php:64
+msgid "Save a seat for January 21, 2027"
+msgstr ""
+
+#: patterns/faq.php
+msgctxt "Pattern title"
+msgid "FAQ"
+msgstr ""
+
+#: patterns/faq.php
+msgctxt "Pattern description"
+msgid "Questions and answers on the core Accordion block. Keyboard and screen reader behaviour comes from core, so there is nothing to wire up."
+msgstr ""
+
+#: patterns/faq.php:17
+msgid "Questions people ask"
+msgstr ""
+
+#: patterns/faq.php:23
+msgid "How do you decide what to review?"
+msgstr ""
+
+#: patterns/faq.php:28
+msgid "Something has to be in daily use for at least a month before it gets written up. If it leaves the desk before then, that becomes the review."
+msgstr ""
+
+#: patterns/faq.php:35
+msgid "Do you get paid for recommendations?"
+msgstr ""
+
+#: patterns/faq.php:40
+msgid "Some links earn a commission. None of them change a verdict, and the section on what does not work is never shortened for a sponsor."
+msgstr ""
+
+#: patterns/faq.php:47
+msgid "Can I suggest something to test?"
+msgstr ""
+
+#: patterns/faq.php:52
+msgid "Yes. Reader suggestions decide roughly half of what gets covered here."
+msgstr ""
+
+#: patterns/feature-list.php
+msgctxt "Pattern title"
+msgid "Three things explained"
+msgstr ""
+
+#: patterns/feature-list.php
+msgctxt "Pattern description"
+msgid "Three short explanations side by side, each under its own heading and a rule, so the three read as a set."
+msgstr ""
+
+#: patterns/feature-list.php:18
+msgid "How a review gets written here"
+msgstr ""
+
+#: patterns/feature-list.php:22
+msgid "The same three steps every time, which is why two reviews on this site can be compared to each other."
+msgstr ""
+
+#: patterns/feature-list.php:29
+msgid "Buy it and use it"
+msgstr ""
+
+#: patterns/feature-list.php:33
+msgid "At retail, for at least six weeks, on the work I would be doing anyway."
+msgstr ""
+
+#: patterns/feature-list.php:39
+msgid "Measure the claims"
+msgstr ""
+
+#: patterns/feature-list.php:43
+msgid "With the same gear in the same room, so the numbers mean something next to each other."
+msgstr ""
+
+#: patterns/feature-list.php:49
+msgid "Name who should skip it"
+msgstr ""
+
+#: patterns/feature-list.php:53
+msgid "If I cannot name that person, the review is not finished yet."
+msgstr ""
+
+#: patterns/footer-about.php
+msgctxt "Pattern title"
+msgid "Footer with about text"
+msgstr ""
+
+#: patterns/footer-about.php
+msgctxt "Pattern description"
+msgid "A short note on who runs the site beside two columns of links, with a credit line underneath. Each link column is its own menu, set in the Site Editor."
+msgstr ""
+
+#: patterns/footer-about.php:20
+#: patterns/page-about.php:19
+msgid "About"
+msgstr ""
+
+#: patterns/footer-about.php:24
+msgid "A one-person publication about writing tools and the business of publishing. Everything reviewed here is bought at retail and used daily for a month first."
+msgstr ""
+
+#: patterns/footer-about.php:32
+#: patterns/footer-about.php:35
+#: patterns/footer-columns.php:24
+#: patterns/footer-columns.php:27
+#: patterns/footer-dark.php:25
+#: patterns/footer-dark.php:28
+msgid "Read"
+msgstr ""
+
+#: patterns/footer-about.php:40
+#: patterns/footer-about.php:43
+msgid "Site"
+msgstr ""
+
+#: patterns/footer-about.php:50
+#: patterns/footer-centered.php:25
+#: patterns/footer-columns.php:50
+#: patterns/footer-cta.php:35
+#: patterns/footer-dark.php:41
+#: patterns/footer-default.php:25
+#: patterns/footer-minimal.php:19
+#: patterns/footer-newsletter.php:41
+#: patterns/footer-social.php:34
+msgid "Built on WordPress with the Osmium block theme."
+msgstr ""
+
+#: patterns/footer-centered.php
+msgctxt "Pattern title"
+msgid "Footer, centered"
+msgstr ""
+
+#: patterns/footer-centered.php
+msgctxt "Pattern description"
+msgid "Site name, links, and a credit line stacked down the middle. Suits a personal site with a short menu."
+msgstr ""
+
+#: patterns/footer-centered.php:22
+#: patterns/footer-default.php:20
+#: patterns/footer-newsletter.php:37
+#: patterns/footer-social.php:20
+msgid "Footer"
+msgstr ""
+
+#: patterns/footer-columns.php
+msgctxt "Pattern title"
+msgid "Footer, four columns"
+msgstr ""
+
+#: patterns/footer-columns.php
+msgctxt "Pattern description"
+msgid "A wide footer with the site name, three link columns, and a legal line."
+msgstr ""
+
+#: patterns/footer-columns.php:32
+#: patterns/footer-dark.php:33
+#: patterns/sidebar-categories.php:17
+#: patterns/sidebar-default.php:30
+msgid "Topics"
+msgstr ""
+
+#: patterns/footer-columns.php:44
+#: patterns/footer-default.php:29
+msgid "RSS feed"
+msgstr ""
+
+#: patterns/footer-cta.php
+msgctxt "Pattern title"
+msgid "Footer with a call to action"
+msgstr ""
+
+#: patterns/footer-cta.php
+msgctxt "Pattern description"
+msgid "A dark band with one heading and one button, then a slim row with the site name and credit line. For a site with a single thing to ask of every reader."
+msgstr ""
+
+#: patterns/footer-cta.php:19
+msgid "Subscribers read each review a day before it goes up."
+msgstr ""
+
+#: patterns/footer-cta.php:24
+msgid "Subscribe by email"
+msgstr ""
+
+#: patterns/footer-dark.php
+msgctxt "Pattern title"
+msgid "Footer, dark"
+msgstr ""
+
+#: patterns/footer-dark.php
+msgctxt "Pattern description"
+msgid "A dark band to close the page, with the site name, two link columns, and a credit line. Follows whichever palette is active, so it stays dark rather than turning white."
+msgstr ""
+
+#: patterns/footer-default.php
+msgctxt "Pattern title"
+msgid "Footer, default"
+msgstr ""
+
+#: patterns/footer-default.php
+msgctxt "Pattern description"
+msgid "Site name and footer links on one row, then a credit line and a link to the feed. The footer Osmium ships with."
+msgstr ""
+
+#: patterns/footer-minimal.php
+msgctxt "Pattern title"
+msgid "Footer, one line"
+msgstr ""
+
+#: patterns/footer-minimal.php
+msgctxt "Pattern description"
+msgid "Site name on the left, a short credit on the right. Nothing else."
+msgstr ""
+
+#: patterns/footer-newsletter.php
+msgctxt "Pattern title"
+msgid "Footer with a signup band"
+msgstr ""
+
+#: patterns/footer-newsletter.php
+msgctxt "Pattern description"
+msgid "A signup invitation above the usual footer links. Replace the button with your form plugin's block to collect addresses in place."
+msgstr ""
+
+#: patterns/footer-newsletter.php:18
+msgid "One email a week, and nothing else"
+msgstr ""
+
+#: patterns/footer-newsletter.php:22
+msgid "What I tried, what I kept, and what went back in the box."
+msgstr ""
+
+#: patterns/footer-social.php
+msgctxt "Pattern title"
+msgid "Footer with social links"
+msgstr ""
+
+#: patterns/footer-social.php
+msgctxt "Pattern description"
+msgid "Site title and footer links on one row, social icons beneath, and a credit line to close. For a site whose readers follow along on other networks."
+msgstr ""
+
+#: patterns/full-author-book.php
+msgctxt "Pattern title"
+msgid "Author site: book page"
+msgstr ""
+
+#: patterns/full-author-book.php
+msgctxt "Pattern description"
+msgid "A page for one book: the pitch and cover, the details in a table, the opening page, praise, notes for reading groups, and the author's other books."
+msgstr ""
+
+#: patterns/full-author-book.php:21
+#: patterns/full-author-home.php:51
+#: patterns/full-author-home.php:106
+#: patterns/full-book-reviews-home.php:102
+#: patterns/full-bookshop-home.php:52
+#: patterns/full-bookshop-staff-picks.php:54
+msgid "Cover of The Salt Orchard by Maren Holt"
+msgstr ""
+
+#: patterns/full-author-book.php:27
+#: patterns/full-author-home.php:22
+#: patterns/full-author-home.php:110
+#: patterns/full-bookshop-home.php:57
+#: patterns/full-bookshop-staff-picks.php:60
+msgid "The Salt Orchard"
+msgstr ""
+
+#: patterns/full-author-book.php:31
+msgid "Three sisters, forty acres of apple trees, and the night the sea came in through the gate."
+msgstr ""
+
+#: patterns/full-author-book.php:35
+msgid "Published"
+msgstr ""
+
+#: patterns/full-author-book.php:35
+msgid "May 12, 2026"
+msgstr ""
+
+#: patterns/full-author-book.php:35
+msgid "Publisher"
+msgstr ""
+
+#: patterns/full-author-book.php:35
+msgid "Northfold Press"
+msgstr ""
+
+#: patterns/full-author-book.php:35
+msgid "Length"
+msgstr ""
+
+#: patterns/full-author-book.php:35
+msgid "336 pages"
+msgstr ""
+
+#: patterns/full-author-book.php:35
+msgid "Hardcover"
+msgstr ""
+
+#: patterns/full-author-book.php:35
+msgid "Ebook"
+msgstr ""
+
+#: patterns/full-author-book.php:40
+msgid "Order from Lantern & Leaf"
+msgstr ""
+
+#: patterns/full-author-book.php:44
+#: patterns/full-author-home.php:39
+#: patterns/full-book-reviews-home.php:120
+#: patterns/full-book-reviews-home.php:148
+#: patterns/full-book-reviews-home.php:176
+msgid "Read the review"
+msgstr ""
+
+#: patterns/full-author-book.php:56
+#: patterns/full-author-home.php:35
+msgid "About the book"
+msgstr ""
+
+#: patterns/full-author-book.php:62
+msgid "When their mother dies in the fall, the Aske sisters inherit forty acres of apple trees on the edge of a tidal marsh, and a sea wall the county has already decided not to mend."
+msgstr ""
+
+#: patterns/full-author-book.php:66
+msgid "Ruth, the middle sister, never left, and she knows every tree by its lean. Nell, the eldest, surveys land for a living three hundred miles inland and makes a point of not coming home. Kit, the youngest, wants to sell to the conservation trust before the water does the arithmetic for them. Then the wall gives way in a February storm, and the orchard starts to drown from the roots up."
+msgstr ""
+
+#: patterns/full-author-book.php:70
+msgid "Across one year, from pruning to harvest, the sisters argue over whether to fight the sea, sell, or graft the salt-hardy trees their grandfather planted, a variety nobody else remembers the name of. It is a novel about inheritance in both senses: the land itself, and a family habit of choosing silence over a straight answer."
+msgstr ""
+
+#: patterns/full-author-book.php:79
+msgid "Read the opening"
+msgstr ""
+
+#: patterns/full-author-book.php:83
+msgid "The first page of chapter one. Ruth, the middle sister, is telling it."
+msgstr ""
+
+#: patterns/full-author-book.php:87
+msgid "The sea came into the orchard on the ninth of February, a little after two in the morning, and it came the way our mother always said it would: not over the wall, but through the gate."
+msgstr ""
+
+#: patterns/full-author-book.php:91
+msgid "I heard it before I understood it. A sound like someone running a bath in the next room, patient and unhurried. By the time I had my boots on and the big flashlight down from its hook by the door, the water was past the first row of Pippins and moving between the trunks as if it had been invited."
+msgstr ""
+
+#: patterns/full-author-book.php:95
+msgid "Nell would say I should have called her then. Kit would say I should have called the county. I didn't call anyone. I stood at the top of the yard in my coat and nightgown and watched the beam go out across a field that had been a field for a hundred and forty years, and was now, very calmly, becoming something else."
+msgstr ""
+
+#: patterns/full-author-book.php:99
+msgid "Our grandfather planted the first trees the spring he came home from the war, on ground his own father had won from the marsh with a spade and forty years of stubbornness. He used to say that salt remembers. He meant the ground: let the sea in once and it will always know the way back. We thought he was talking about apples. He was talking about us."
+msgstr ""
+
+#: patterns/full-author-book.php:103
+msgid "At first light I walked the wall. The breach was down by the old sluice, no wider than a farm gate, and its edges were soft as cake. Someone had tied a length of blue baling twine to the fence post beside it, years ago, and it was still there, knotted twice, pointing out to sea like a finger."
+msgstr ""
+
+#: patterns/full-author-book.php:107
+msgid "I took a photograph of it for Nell, because she would want the measurements. Then I put the phone back in my pocket and didn't send it."
+msgstr ""
+
+#: patterns/full-author-book.php:114
+msgid "What other writers said"
+msgstr ""
+
+#: patterns/full-author-book.php:121
+msgid "The breach in the sea wall is no wider than a farm gate, and Holt makes it feel like the end of the world. I still think about that blue twine."
+msgstr ""
+
+#: patterns/full-author-book.php:122
+msgid "Samuel Okoro, author of The Borrowed Hour"
+msgstr ""
+
+#: patterns/full-author-book.php:129
+msgid "Funny where families are funny, which is usually at the kitchen table, and devastating everywhere else."
+msgstr ""
+
+#: patterns/full-author-book.php:130
+msgid "Lena Varga, author of An Orbit of Small Things"
+msgstr ""
+
+#: patterns/full-author-book.php:139
+msgid "For reading groups"
+msgstr ""
+
+#: patterns/full-author-book.php:143
+msgid "Five questions to start the conversation. They give away the middle of the book, but not the ending."
+msgstr ""
+
+#: patterns/full-author-book.php:148
+msgid "Ruth stays, Nell leaves, and Kit wants to sell. Whose choice did you understand best at the start, and had that changed by the harvest?"
+msgstr ""
+
+#: patterns/full-author-book.php:152
+msgid "Their grandfather says that salt remembers. What else in the novel remembers, and what does the family work hardest to forget?"
+msgstr ""
+
+#: patterns/full-author-book.php:156
+msgid "Ruth photographs the breach for Nell and doesn't send it. Where else do the sisters keep things from each other, and what does it cost them?"
+msgstr ""
+
+#: patterns/full-author-book.php:160
+msgid "The conservation trust wants to let the sea back in. Is selling to them a surrender, a gift, or something harder to name?"
+msgstr ""
+
+#: patterns/full-author-book.php:164
+msgid "The book asks what a family owes the land. By the last page, what do you think the land has kept?"
+msgstr ""
+
+#: patterns/full-author-book.php:169
+msgid "Reading it with a group? I'm answering questions online on November 12, 2026, at 8 pm."
+msgstr ""
+
+#: patterns/full-author-book.php:169
+msgid "See the event"
+msgstr ""
+
+#: patterns/full-author-book.php:169
+msgid ", or write to me at"
+msgstr ""
+
+#: patterns/full-author-book.php:169
+msgid "hello@marenholt.example"
+msgstr ""
+
+#: patterns/full-author-book.php:177
+msgid "Also by Maren Holt"
+msgstr ""
+
+#: patterns/full-author-book.php:181
+msgid "A book of stories and a first novel, both in paperback and ebook."
+msgstr ""
+
+#: patterns/full-author-book.php:185
+msgid "See all three books"
+msgstr ""
+
+#: patterns/full-author-book.php:191
+#: patterns/full-author-home.php:128
+msgid "Cover of Nine Lamps on Quarry Lane by Maren Holt"
+msgstr ""
+
+#: patterns/full-author-book.php:195
+#: patterns/full-author-home.php:132
+msgid "Nine Lamps on Quarry Lane"
+msgstr ""
+
+#: patterns/full-author-book.php:199
+#: patterns/full-author-home.php:136
+msgid "A novel, 2023"
+msgstr ""
+
+#: patterns/full-author-book.php:203
+#: patterns/full-author-home.php:140
+msgid "A lamplighter's apprentice records one street for a year and learns which windows stay dark on purpose."
+msgstr ""
+
+#: patterns/full-author-book.php:207
+#: patterns/full-author-home.php:144
+msgid "Available in paperback, $18, and as an ebook, $11."
+msgstr ""
+
+#: patterns/full-author-book.php:213
+#: patterns/full-author-home.php:150
+msgid "Cover of Low Tide Letters by Maren Holt"
+msgstr ""
+
+#: patterns/full-author-book.php:217
+#: patterns/full-author-home.php:154
+msgid "Low Tide Letters"
+msgstr ""
+
+#: patterns/full-author-book.php:221
+#: patterns/full-author-home.php:158
+msgid "Stories, 2020"
+msgstr ""
+
+#: patterns/full-author-book.php:225
+#: patterns/full-author-home.php:162
+msgid "Eleven stories from one seaside town, told in letters, lists, and lost-and-found notes."
+msgstr ""
+
+#: patterns/full-author-book.php:229
+#: patterns/full-author-home.php:166
+msgid "Available in paperback, $16, and as an ebook, $9."
+msgstr ""
+
+#: patterns/full-author-home.php
+msgctxt "Pattern title"
+msgid "Author site: home"
+msgstr ""
+
+#: patterns/full-author-home.php
+msgctxt "Pattern description"
+msgid "An author's front page: the new book with its cover, praise from other writers, the backlist, an about section, upcoming events, and a newsletter signup."
+msgstr ""
+
+#: patterns/full-author-home.php:26
+msgid "Maren Holt's new novel, out now from Northfold Press."
+msgstr ""
+
+#: patterns/full-author-home.php:30
+msgid "Three sisters inherit an apple orchard on a tidal marsh the year the sea wall fails. Ruth wants to fight the water, Kit wants to sell, and Nell wants to be anywhere else. What does a family owe the land, and what does the land keep?"
+msgstr ""
+
+#: patterns/full-author-home.php:44
+msgid "Hardcover, $28. Ebook, $14. 336 pages."
+msgstr ""
+
+#: patterns/full-author-home.php:60
+msgid "Praise for The Salt Orchard"
+msgstr ""
+
+#: patterns/full-author-home.php:67
+msgid "Holt gives each sister her own way of not saying the thing. By the last chapter you can hear all three silences at once."
+msgstr ""
+
+#: patterns/full-author-home.php:68
+msgid "Aoife Brennan, author of Salt, Stone, Kettle"
+msgstr ""
+
+#: patterns/full-author-home.php:75
+msgid "I read the flood chapter standing up in my kitchen and burned the toast. She knows exactly what water does to a house, and to the people arguing inside it."
+msgstr ""
+
+#: patterns/full-author-home.php:76
+msgid "Priya Castellan, author of The Lighthouse Ledger"
+msgstr ""
+
+#: patterns/full-author-home.php:83
+msgid "A stubborn, generous novel. It made me want to plant a tree I won't live to pick from."
+msgstr ""
+
+#: patterns/full-author-home.php:84
+msgid "June Park, editor of Tideline Quarterly"
+msgstr ""
+
+#: patterns/full-author-home.php:95
+msgid "Three books so far"
+msgstr ""
+
+#: patterns/full-author-home.php:99
+msgid "A book of stories in 2020, then two novels, each one a little longer than the last."
+msgstr ""
+
+#: patterns/full-author-home.php:114
+msgid "A novel, 2026"
+msgstr ""
+
+#: patterns/full-author-home.php:118
+msgid "Three sisters inherit an orchard on a tidal marsh the year the sea wall fails."
+msgstr ""
+
+#: patterns/full-author-home.php:122
+msgid "Hardcover, $28. Ebook, $14."
+msgstr ""
+
+#: patterns/full-author-home.php:122
+msgid "Read the first page"
+msgstr ""
+
+#: patterns/full-author-home.php:183
+msgid "About me"
+msgstr ""
+
+#: patterns/full-author-home.php:187
+msgid "I grew up on a salt marsh where the school road flooded twice a month and my father kept the tide table pinned above the stove. For eleven years I wrote funding bids for a coastal land trust, which taught me how to make a case in four hundred words, and how little a sea wall can promise."
+msgstr ""
+
+#: patterns/full-author-home.php:191
+msgid "Low Tide Letters came out in 2020 and Nine Lamps on Quarry Lane in 2023. The Salt Orchard took five years and three drafts; the first draft had four sisters, and one of them didn't survive the second. I live in Northfold now. I write at the kitchen table from six until the kettle goes cold, spend the afternoons in the library calling it research, and answer every letter, slowly."
+msgstr ""
+
+#: patterns/full-author-home.php:195
+msgid "Read Five Questions for Maren Holt"
+msgstr ""
+
+#: patterns/full-author-home.php:195
+msgid ", my interview with June Park for Tideline Quarterly."
+msgstr ""
+
+#: patterns/full-author-home.php:205
+msgid "Where to find me this fall"
+msgstr ""
+
+#: patterns/full-author-home.php:209
+msgid "Three evenings, and one of them you can join from your own couch."
+msgstr ""
+
+#: patterns/full-author-home.php:220
+msgid "Reading and signing for The Salt Orchard at Lantern & Leaf Books, Mill Street, 7 pm."
+msgstr ""
+
+#: patterns/full-author-home.php:225
+msgid "See the shop's events"
+msgstr ""
+
+#: patterns/full-author-home.php:232
+msgid "October 22, 2026"
+msgstr ""
+
+#: patterns/full-author-home.php:236
+msgid "In conversation with Aoife Brennan in the Reading Room at Northfold Library, 6:30 pm."
+msgstr ""
+
+#: patterns/full-author-home.php:241
+msgid "Send a question ahead"
+msgstr ""
+
+#: patterns/full-author-home.php:252
+msgid "A book club Q&A for reading groups, online, 8 pm."
+msgstr ""
+
+#: patterns/full-author-home.php:257
+msgid "Sign up your reading group"
+msgstr ""
+
+#: patterns/full-author-home.php:266
+msgid "Letters from Northfold"
+msgstr ""
+
+#: patterns/full-author-home.php:270
+msgid "First news of readings and new books, a page of whatever I'm working on, and the best thing I read that season. A few letters a year, never more."
+msgstr ""
+
+#: patterns/full-author-home.php:275
+#: patterns/full-book-reviews-home.php:356
+msgid "Sign up by email"
+msgstr ""
+
+#: patterns/full-author-home.php:280
+msgid "The button opens a short email to me. Send it as it is and you're on the list."
+msgstr ""
+
+#: patterns/full-book-reviews-home.php
+msgctxt "Pattern title"
+msgid "Book review blog: home"
+msgstr ""
+
+#: patterns/full-book-reviews-home.php
+msgctxt "Pattern description"
+msgid "The front page of a book review blog: your latest reviews, a best-of list, genres to browse, how the ratings work, an about note, and a signup."
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:22
+msgid "One honest book review a week, with the flaws left in."
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:26
+msgid "I buy every book I review, read it to the last page, and score the story, the prose, the pacing, and the ending on their own. The newest post picks four books for a long weekend."
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:31
+msgid "Read the long weekend list"
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:35
+msgid "How I rate books"
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:43
+msgid "Six book covers on a shelf"
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:52
+msgid "Latest reviews"
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:56
+msgid "A new one every Sunday, each with a score, a verdict you can read in ten seconds, and a section on what doesn't work."
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:74
+msgid "No reviews here yet. The first one goes up on Sunday."
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:85
+msgid "Best of 2026 so far"
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:89
+msgid "Three books from this year I would buy again at full price."
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:93
+msgid "Two of them tied at 4.5, so the order is my call, and each pick says why. Nothing has earned a 5 yet."
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:108
+msgid "1. The Salt Orchard"
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:112
+#: patterns/full-book-reviews-home.php:140
+msgid "4.5 out of 5"
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:116
+msgid "Maren Holt, literary fiction. Three sisters and a drowning orchard, and the only novel this year I finished and started again the same week."
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:130
+#: patterns/full-bookshop-staff-picks.php:86
+msgid "Cover of Salt, Stone, Kettle by Aoife Brennan"
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:136
+msgid "2. Salt, Stone, Kettle"
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:144
+msgid "Aoife Brennan, poetry. Tied on score with the Holt, and second only because its 96 pages left me wanting more."
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:158
+#: patterns/full-bookshop-staff-picks.php:170
+msgid "Cover of The Lighthouse Ledger by Priya Castellan"
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:164
+msgid "3. The Lighthouse Ledger"
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:168
+msgid "4.0 out of 5"
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:172
+msgid "Priya Castellan, mystery. The fairest puzzle of the year."
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:172
+#: patterns/full-bookshop-staff-picks.php:236
+msgid "The Borrowed Hour"
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:172
+msgid "scored the same, but this one has the better ending."
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:188
+msgid "Browse by genre"
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:192
+msgid "Each genre page lists every review on that shelf, newest first."
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:198
+msgid "Literary fiction"
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:202
+msgid "Novels where the sentences carry as much weight as the plot."
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:208
+msgid "Mystery"
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:212
+msgid "Puzzles, scored on whether they play fair with the reader."
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:218
+msgid "Nonfiction"
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:222
+msgid "History and ideas, judged on whether the argument holds up."
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:228
+msgid "Science fiction"
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:232
+msgid "Big premises, and whether the book earns its page count."
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:238
+msgid "Poetry"
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:242
+msgid "Short books that take longer to read than their page count says."
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:254
+msgid "How I rate"
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:260
+msgid "Out of 5, in half stars. Story, prose, pacing, and the ending are scored separately, and the overall is their plain average, rounded to the nearest half star."
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:264
+msgid "A 3 means I finished it and wouldn't press it on anyone. A 4 means I'd buy it as a present. A 5 means I'd reread it straight away, and nothing has earned one this year."
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:272
+msgid "Story"
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:276
+msgid "Does the book know what it's about, and does every thread earn its place? For poetry and nonfiction, it's the shape of the whole."
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:282
+msgid "Prose"
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:286
+msgid "Would I read these sentences if nothing happened in them? Clear beats clever, and clever has to earn its keep."
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:292
+msgid "Pacing"
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:296
+msgid "Where did I put the book down, and how long did it take me to pick it back up?"
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:302
+msgid "The ending"
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:306
+msgid "Does the last chapter pay for the first one? I score it without spoiling it."
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:323
+msgid "About The Long Shelf"
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:327
+msgid "I'm Theo Brandt. I spent eleven years as a copy editor on a newspaper's night desk, which mostly taught me to notice when a sentence claims more than it delivers."
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:331
+msgid "The Long Shelf started as a spreadsheet of every book I finished, with one column for the page where I nearly stopped. That column is still the most useful part of every review."
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:335
+msgid "How I buy books:"
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:335
+msgid "I pay for every book I review, at full price, usually from"
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:335
+msgid "Lantern & Leaf"
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:335
+msgid "on Mill Street. Publishers don't send me copies, nobody reads a review before it goes up, and there are no affiliate links here. If that ever changes, the post will say so in its first line."
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:339
+msgid "Letters, arguments, and corrections go to"
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:339
+msgid "letters@thelongshelf.example"
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:339
+msgid ". I read all of them, and I publish every correction."
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:347
+msgid "One review every Sunday"
+msgstr ""
+
+#: patterns/full-book-reviews-home.php:351
+msgid "The week's review, a note on the book I gave up on and why, and nothing else. Send an email and I'll add you by hand."
+msgstr ""
+
+#: patterns/full-bookshop-home.php
+msgctxt "Pattern title"
+msgid "Bookshop: home"
+msgstr ""
+
+#: patterns/full-bookshop-home.php
+msgctxt "Pattern description"
+msgid "An independent bookshop's front page: a cover-image opener, staff picks, a book club on three plans, events, opening hours and directions, and a signup."
+msgstr ""
+
+#: patterns/full-bookshop-home.php:17
+#: patterns/full-bookshop-home.php:18
+msgid "Six book covers standing on a wooden shelf"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:19
+msgid "Your next favorite book is already on Mill Street"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:23
+msgid "We're a small independent bookshop at 14 Mill Street. The three of us read the new arrivals before they reach the front table, and we'll tell you honestly which ones to skip."
+msgstr ""
+
+#: patterns/full-bookshop-home.php:28
+msgid "See the staff picks"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:32
+msgid "Plan your visit"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:41
+msgid "Staff picks this month"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:45
+msgid "Four books we can't stop recommending this September. They're on the front table by the door, each with a note from whoever picked it."
+msgstr ""
+
+#: patterns/full-bookshop-home.php:61
+#: patterns/full-bookshop-staff-picks.php:64
+msgid "Maren Holt"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:65
+msgid "Three sisters, one flooding orchard, and the best family argument I've read all year."
+msgstr ""
+
+#: patterns/full-bookshop-home.php:69
+msgid "Hardcover, $28. Picked by Ada."
+msgstr ""
+
+#: patterns/full-bookshop-home.php:75
+#: patterns/full-bookshop-home.php:105
+#: patterns/full-bookshop-home.php:135
+#: patterns/full-bookshop-home.php:165
+msgid "Reserve a copy"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:82
+#: patterns/full-bookshop-staff-picks.php:202
+msgid "Cover of The Quiet Engine by Hal Morrow"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:87
+#: patterns/full-bookshop-staff-picks.php:208
+msgid "The Quiet Engine"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:91
+#: patterns/full-bookshop-staff-picks.php:212
+msgid "Hal Morrow"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:95
+msgid "A silent ferry, a route nobody listed, and chapters so short I missed my bus stop twice."
+msgstr ""
+
+#: patterns/full-bookshop-home.php:99
+msgid "Paperback, $18. Picked by Marcus."
+msgstr ""
+
+#: patterns/full-bookshop-home.php:112
+#: patterns/full-bookshop-staff-picks.php:282
+msgid "Cover of Paper Boats by Tomas Reyes"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:117
+#: patterns/full-bookshop-staff-picks.php:288
+msgid "Paper Boats"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:121
+#: patterns/full-bookshop-staff-picks.php:292
+msgid "Tomas Reyes"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:125
+msgid "Two neighbors, one rainy street, and a boat race that goes much farther than anyone planned."
+msgstr ""
+
+#: patterns/full-bookshop-home.php:129
+msgid "Hardcover, $17. Picked by Lin."
+msgstr ""
+
+#: patterns/full-bookshop-home.php:142
+#: patterns/full-bookshop-staff-picks.php:310
+msgid "Cover of The Winter Kitchen Almanac by Rosa Delgado"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:147
+#: patterns/full-bookshop-staff-picks.php:316
+msgid "The Winter Kitchen Almanac"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:151
+#: patterns/full-bookshop-staff-picks.php:320
+msgid "Rosa Delgado"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:155
+msgid "Ninety cold-weather recipes, week by week, and a pantry plan that means you throw out almost nothing."
+msgstr ""
+
+#: patterns/full-bookshop-home.php:159
+msgid "Hardcover, $32. Picked by Lin."
+msgstr ""
+
+#: patterns/full-bookshop-home.php:173
+msgid "See all eight staff picks"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:182
+msgid "Join the book club"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:186
+msgid "Tell us two books you loved and one you gave up on. Every month one of us picks a new book with you in mind and tucks a note inside saying why."
+msgstr ""
+
+#: patterns/full-bookshop-home.php:192
+msgid "Paperback club"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:201
+#: patterns/full-bookshop-home.php:237
+msgid "a month"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:207
+msgid "One new paperback a month, chosen by the staff"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:211
+msgid "A handwritten note on why we picked it for you"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:215
+#: patterns/full-bookshop-home.php:255
+msgid "Kept behind the counter until you come in"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:221
+#: patterns/full-bookshop-home.php:261
+#: patterns/full-bookshop-home.php:297
+msgid "Join at the counter"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:228
+msgid "Hardback club"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:243
+msgid "One new hardback a month"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:247
+msgid "Often a signed copy"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:251
+msgid "The same handwritten note on why it's yours"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:268
+msgid "Gift, three months"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:277
+msgid "once, for three months"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:283
+msgid "Three paperbacks, posted monthly"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:287
+msgid "A card with your message, written out by hand"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:291
+msgid "Paid once, so there's nothing to cancel"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:308
+msgid "Events at the shop"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:312
+msgid "Two evenings and a Saturday morning this fall. Seats are limited to the chairs we can fit between the shelves, so email us to save one."
+msgstr ""
+
+#: patterns/full-bookshop-home.php:318
+msgid "Maren Holt reads from The Salt Orchard"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:322
+msgid "Thursday, October 8, 2026, at 7 pm. Maren reads from"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:322
+msgid "her new novel"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:322
+msgid "about three sisters and a failing sea wall, then signs copies."
+msgstr ""
+
+#: patterns/full-bookshop-home.php:327
+msgid "Save a seat for October 8"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:334
+msgid "Saturday story time with Paper Boats"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:338
+msgid "Saturday, October 17, 2026, at 10:30 am. Lin reads Tomas Reyes's picture book, then everyone folds a boat to take home. For ages four to seven."
+msgstr ""
+
+#: patterns/full-bookshop-home.php:343
+msgid "Save a spot on the rug"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:350
+msgid "Crime night: Priya Castellan and Hal Morrow"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:354
+msgid "Thursday, November 5, 2026, at 7 pm. Marcus asks the authors of The Lighthouse Ledger and The Quiet Engine how you hide a clue in plain sight."
+msgstr ""
+
+#: patterns/full-bookshop-home.php:359
+msgid "Save a seat for November 5"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:369
+msgid "Visit the shop"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:373
+msgid "We're at 14 Mill Street and open every day. Coming in for one particular book? Reserve it first and it'll be waiting behind the counter with your name on it."
+msgstr ""
+
+#: patterns/full-bookshop-home.php:380
+msgid "Find us"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:384
+msgid "14 Mill Street"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:388
+msgid "Look for the lantern over the door and the chalkboard that's usually wrong about the weather."
+msgstr ""
+
+#: patterns/full-bookshop-home.php:394
+msgid "Opening hours"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:398
+msgid "Days"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:398
+msgid "Hours"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:398
+msgid "Monday to Saturday"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:398
+msgid "9 am to 7 pm"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:398
+msgid "Sunday"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:398
+msgid "11 am to 5 pm"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:404
+msgid "Write to us"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:408
+msgid "shop@lanternandleaf.example"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:412
+msgid "Send us a title, a half-remembered cover, or the plot as best you can recall it. We're good at this."
+msgstr ""
+
+#: patterns/full-bookshop-home.php:419
+#: patterns/full-bookshop-staff-picks.php:349
+msgid "How reserving works"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:424
+msgid "Email us the title, or ask at the counter."
+msgstr ""
+
+#: patterns/full-bookshop-home.php:428
+msgid "We put your copy behind the counter with your name on it and hold it for seven days."
+msgstr ""
+
+#: patterns/full-bookshop-home.php:432
+msgid "You pay when you pick it up, at the counter. There's nothing to pay online and no deposit."
+msgstr ""
+
+#: patterns/full-bookshop-home.php:438
+msgid "Email us to reserve"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:448
+msgid "New arrivals every Friday"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:452
+msgid "One short email on Friday morning: what came off the delivery van that week, which of us has already claimed it, and which event seats are still open."
+msgstr ""
+
+#: patterns/full-bookshop-home.php:457
+msgid "Send me the Friday email"
+msgstr ""
+
+#: patterns/full-bookshop-home.php:462
+msgid "Fridays only. Reply \"stop\" anytime and we'll take you off the list by hand."
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php
+msgctxt "Pattern title"
+msgid "Bookshop: staff picks"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php
+msgctxt "Pattern description"
+msgid "Recommendations grouped by bookseller, each book with its cover and a short note, ending with a way to have a copy kept aside."
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:20
+msgid "Staff picks"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:24
+msgid "Eight books the three of us keep pressing into people's hands this fall. Each note was written by whoever picked the book, after reading every page of it, acknowledgments included."
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:28
+msgid "Jump to"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:28
+msgid "Ada's fiction and poetry"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:28
+msgid "Marcus's crime and thrillers"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:28
+msgid ", or"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:28
+msgid "Lin's children's books and kitchen shelf"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:41
+msgid "Ada: fiction and poetry"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:45
+msgid "Ada runs the fiction and poetry tables. She reads the last page first, and she'd like you to know that's allowed."
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:68
+msgid "Hardcover, 336 pages, $28"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:72
+msgid "Three sisters inherit an apple orchard on a tidal marsh the year the sea wall fails, and each of them wants to save something different. I read it in two sittings, then made Marcus read the chapter where the salt water reaches the oldest trees. Maren reads here on"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:72
+msgid "October 8"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:72
+msgid ", so bring your copy to get it signed."
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:76
+#: patterns/full-bookshop-staff-picks.php:108
+#: patterns/full-bookshop-staff-picks.php:140
+#: patterns/full-bookshop-staff-picks.php:192
+#: patterns/full-bookshop-staff-picks.php:252
+msgid "Read the review on The Long Shelf"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:92
+msgid "Salt, Stone, Kettle"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:96
+msgid "Aoife Brennan"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:100
+msgid "Paperback, 96 pages, $17"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:104
+msgid "Poems about kitchens, coastlines, and the things that outlast the people who used them: a kettle nobody will throw out, a bread knife worn thin at one end. I've read half of them aloud at the counter by now. It's quietly a book about grief, and it never once says so."
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:118
+msgid "Cover of An Orbit of Small Things by Lena Varga"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:124
+msgid "An Orbit of Small Things"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:128
+msgid "Lena Varga"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:132
+msgid "Paperback, 412 pages, $20"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:136
+msgid "A mechanic on a repair station at the edge of a dying colony starts getting messages from the parts she fixes. The middle hundred pages drift, and I won't pretend they don't. Stay for the last act, where a single pressure valve gets the best scene in the book."
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:157
+msgid "Marcus: crime and thrillers"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:161
+msgid "Marcus runs crime and thrillers, and he likes a book where the timetable is the plot. That's how a history of clocks ended up on his table."
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:176
+msgid "The Lighthouse Ledger"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:180
+msgid "Priya Castellan"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:184
+msgid "Paperback, 368 pages, $19"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:188
+msgid "A keeper's logbook turns up forty years after the light went dark, with one page torn out. Priya Castellan hides her clues in tide tables, and yes, I checked them against each other, and yes, they hold. The solution is fair, which is rarer than it should be."
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:216
+msgid "Paperback, 352 pages, $18"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:220
+msgid "An engineer finds out that the silent electric ferry she designed runs a second route that isn't on any timetable. The chapters are short and the ferry stays eerily calm, which makes every unscheduled stop feel like a threat. Hal and Priya are both here for"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:220
+msgid "crime night on November 5"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:230
+msgid "Cover of The Borrowed Hour by Samuel Okoro"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:240
+msgid "Samuel Okoro"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:244
+msgid "Hardcover, 304 pages, $30"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:248
+msgid "My one nonfiction pick, and it reads like a heist: from monastery bells to shift work, Samuel Okoro shows how the clock stopped describing the day and started running it. The chapters on factory whistles are the best thing I read all summer. The final stretch races through the present day and feels thin next to the rest."
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:269
+msgid "Lin: children's books and the kitchen shelf"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:273
+msgid "Lin runs the children's corner and, because somebody had to, the kitchen shelf. Ask about either and you'll leave with two books."
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:296
+msgid "Hardcover, 40 pages, $17"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:300
+msgid "Two neighbors race paper boats down a rainy street and end up a long way from home. It's for ages four to seven, and the rain on every spread is worth slowing down for. I'm reading it at"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:300
+msgid "Saturday story time on October 17"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:300
+msgid ", and there will be folding afterward."
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:324
+msgid "Hardcover, 256 pages, $32"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:328
+msgid "Ninety recipes for the cold months, arranged week by week, so you always know what's for dinner next Tuesday. The pantry plan is the real reason to buy it: I followed it through February and threw out almost nothing. The soups beat the desserts by a mile."
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:340
+msgid "Want one kept aside for you?"
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:344
+msgid "Email us the title or tell us at the counter. We'll hold your copy for seven days, and you pay when you pick it up."
+msgstr ""
+
+#: patterns/full-bookshop-staff-picks.php:353
+msgid "Email the shop"
+msgstr ""
+
+#: patterns/full-magazine-home.php
+msgctxt "Pattern title"
+msgid "Literary magazine: home"
+msgstr ""
+
+#: patterns/full-magazine-home.php
+msgctxt "Pattern description"
+msgid "A literary magazine's front page: the current issue, pieces from your posts, past issues, a submissions call, the masthead, and two subscription plans."
+msgstr ""
+
+#: patterns/full-magazine-home.php:21
+msgid "Cover of Tideline Quarterly, Issue 12"
+msgstr ""
+
+#: patterns/full-magazine-home.php:27
+msgid "What we keep"
+msgstr ""
+
+#: patterns/full-magazine-home.php:31
+msgid "Issue 12, Summer 2026"
+msgstr ""
+
+#: patterns/full-magazine-home.php:35
+msgid "Every piece in this issue began with someone refusing to let something go: a beach that ran out of glass, a landlord's list, a notebook of other people's sentences, an orchard the sea wants back. We didn't plan a theme, but the submissions pile kept handing us this one until we gave in. Read the story and the poem together if you can; we accepted them a week apart and haven't been able to separate them since."
+msgstr ""
+
+#: patterns/full-magazine-home.php:39
+msgid "June Park, Editor"
+msgstr ""
+
+#: patterns/full-magazine-home.php:45
+msgid "The Glass Harvest"
+msgstr ""
+
+#: patterns/full-magazine-home.php:49
+msgid "Fiction by Noor Haddad"
+msgstr ""
+
+#: patterns/full-magazine-home.php:55
+msgid "Inventory for a Rented Room"
+msgstr ""
+
+#: patterns/full-magazine-home.php:59
+msgid "Poetry by Aoife Brennan"
+msgstr ""
+
+#: patterns/full-magazine-home.php:65
+msgid "On Keeping a Commonplace Book"
+msgstr ""
+
+#: patterns/full-magazine-home.php:69
+msgid "Essay by Samuel Okoro"
+msgstr ""
+
+#: patterns/full-magazine-home.php:75
+msgid "Five Questions for Maren Holt"
+msgstr ""
+
+#: patterns/full-magazine-home.php:79
+msgid "Interview by June Park"
+msgstr ""
+
+#: patterns/full-magazine-home.php:90
+msgid "In this issue"
+msgstr ""
+
+#: patterns/full-magazine-home.php:94
+msgid "One story, one poem, one essay, and one interview. Start anywhere, though the editors would start with the story."
+msgstr ""
+
+#: patterns/full-magazine-home.php:110
+msgid "The Issue 12 pieces will appear here once they're published."
+msgstr ""
+
+#: patterns/full-magazine-home.php:121
+msgid "Past issues"
+msgstr ""
+
+#: patterns/full-magazine-home.php:125
+msgid "We print each issue once, and both of these are sold out on paper. Digital subscribers can still read every piece in the archive."
+msgstr ""
+
+#: patterns/full-magazine-home.php:131
+msgid "Cover of Tideline Quarterly, Issue 11"
+msgstr ""
+
+#: patterns/full-magazine-home.php:135
+msgid "Issue 11, Spring 2026"
+msgstr ""
+
+#: patterns/full-magazine-home.php:139
+msgid "The weather issue, with a story told entirely in marine forecasts and six poems written during one flood."
+msgstr ""
+
+#: patterns/full-magazine-home.php:145
+msgid "Cover of Tideline Quarterly, Issue 10"
+msgstr ""
+
+#: patterns/full-magazine-home.php:149
+msgid "Issue 10, Winter 2026"
+msgstr ""
+
+#: patterns/full-magazine-home.php:153
+msgid "The letters issue: fiction written as letters, and an essay on the last post office on the coast."
+msgstr ""
+
+#: patterns/full-magazine-home.php:163
+msgid "Submissions open in October"
+msgstr ""
+
+#: patterns/full-magazine-home.php:167
+msgid "The window for Issue 14 runs from October 1 to 31, 2026. We read everything that arrives in those 31 days, and nothing that arrives outside them."
+msgstr ""
+
+#: patterns/full-magazine-home.php:172
+msgid "Fiction up to 5,000 words"
+msgstr ""
+
+#: patterns/full-magazine-home.php:176
+msgid "Up to five poems"
+msgstr ""
+
+#: patterns/full-magazine-home.php:180
+msgid "Essays up to 4,000 words"
+msgstr ""
+
+#: patterns/full-magazine-home.php:186
+msgid "Send your work"
+msgstr ""
+
+#: patterns/full-magazine-home.php:194
+msgid "What we look for"
+msgstr ""
+
+#: patterns/full-magazine-home.php:198
+msgid "Work that knows what it's about by the last line. We want stories with weather in them, poems only one person could have written, and essays that argue with a book instead of summarizing it. We're tired of endings that turn out to be dreams, and of final stanzas that explain the poem."
+msgstr ""
+
+#: patterns/full-magazine-home.php:204
+msgid "How to send"
+msgstr ""
+
+#: patterns/full-magazine-home.php:208
+msgid "editors@tideline.example"
+msgstr ""
+
+#: patterns/full-magazine-home.php:208
+msgid "with one file attached and the kind in the subject line: fiction, poetry, or essay. Put your name on the file and two lines about yourself in the email. Sending the same piece elsewhere is fine; tell us the day someone says yes."
+msgstr ""
+
+#: patterns/full-magazine-home.php:214
+msgid "When you'll hear back"
+msgstr ""
+
+#: patterns/full-magazine-home.php:218
+msgid "Hanna Lind reads the fiction, Idris Bello reads the poems, and June Park reads the essays and every second round. You'll have an answer within eight weeks of the window closing, and every no is written by one of us."
+msgstr ""
+
+#: patterns/full-magazine-home.php:228
+msgid "Masthead"
+msgstr ""
+
+#: patterns/full-magazine-home.php:232
+msgid "Four people read everything. There are no interns and no first readers, which is why the window is only a month long."
+msgstr ""
+
+#: patterns/full-magazine-home.php:243
+msgid "June Park"
+msgstr ""
+
+#: patterns/full-magazine-home.php:247
+msgid "Editor. Reads every essay and every second round."
+msgstr ""
+
+#: patterns/full-magazine-home.php:259
+msgid "Hanna Lind"
+msgstr ""
+
+#: patterns/full-magazine-home.php:263
+msgid "Fiction editor. Reads every story to the last page."
+msgstr ""
+
+#: patterns/full-magazine-home.php:275
+msgid "Idris Bello"
+msgstr ""
+
+#: patterns/full-magazine-home.php:279
+msgid "Poetry editor. Reads every poem aloud at least once."
+msgstr ""
+
+#: patterns/full-magazine-home.php:291
+msgid "Oskar Fenn"
+msgstr ""
+
+#: patterns/full-magazine-home.php:295
+msgid "Design. Sets every page and makes the covers."
+msgstr ""
+
+#: patterns/full-magazine-home.php:306
+msgid "Two ways to read Tideline"
+msgstr ""
+
+#: patterns/full-magazine-home.php:310
+msgid "Subscriptions pay the contributors. Every piece is paid for on acceptance, and a poem earns the same fee as a story."
+msgstr ""
+
+#: patterns/full-magazine-home.php:316
+msgid "Digital"
+msgstr ""
+
+#: patterns/full-magazine-home.php:325
+#: patterns/full-magazine-home.php:361
+msgid "a year"
+msgstr ""
+
+#: patterns/full-magazine-home.php:331
+msgid "Four issues a year, on the day each one comes out"
+msgstr ""
+
+#: patterns/full-magazine-home.php:335
+msgid "Every piece in the archive, back to Issue 1"
+msgstr ""
+
+#: patterns/full-magazine-home.php:339
+msgid "Reads well on a phone, a tablet, or a laptop"
+msgstr ""
+
+#: patterns/full-magazine-home.php:345
+msgid "Subscribe to digital"
+msgstr ""
+
+#: patterns/full-magazine-home.php:352
+msgid "Print and digital"
+msgstr ""
+
+#: patterns/full-magazine-home.php:367
+msgid "Everything in Digital"
+msgstr ""
+
+#: patterns/full-magazine-home.php:371
+msgid "A printed copy of each issue, mailed the week it comes out"
+msgstr ""
+
+#: patterns/full-magazine-home.php:375
+msgid "Four issues on your shelf by this time next year"
+msgstr ""
+
+#: patterns/full-magazine-home.php:381
+msgid "Subscribe to print and digital"
+msgstr ""
+
+#: patterns/gallery-grid.php
+msgctxt "Pattern title"
+msgid "Image gallery"
+msgstr ""
+
+#: patterns/gallery-grid.php
+msgctxt "Pattern description"
+msgid "Three images in a row with a short caption on each. When you swap in your own photos, give each one alt text as well as a caption."
+msgstr ""
+
+#: patterns/gallery-grid.php:17
+msgid "From the test bench"
+msgstr ""
+
+#: patterns/gallery-grid.php:22
+msgid "The desk, in March"
+msgstr ""
+
+#: patterns/gallery-grid.php:26
+msgid "Week two of the chair test"
+msgstr ""
+
+#: patterns/gallery-grid.php:30
+msgid "Notes after thirty days"
+msgstr ""
+
+#: patterns/header-centered.php
+msgctxt "Pattern title"
+msgid "Header, centered"
+msgstr ""
+
+#: patterns/header-centered.php
+msgctxt "Pattern description"
+msgid "Site title on its own line with the navigation centered beneath it."
+msgstr ""
+
+#: patterns/header-dark.php
+msgctxt "Pattern title"
+msgid "Header, dark"
+msgstr ""
+
+#: patterns/header-dark.php
+msgctxt "Pattern description"
+msgid "Site title and navigation on a dark full-width band. Uses the Dark section style, so it follows whichever palette is active. Pairs with the dark footer."
+msgstr ""
+
+#: patterns/header-dark.php:24
+#: patterns/header-default.php:25
+#: patterns/header-minimal.php:18
+#: patterns/header-search.php:26
+#: patterns/header-social.php:25
+#: patterns/header-stacked.php:29
+#: patterns/header-tagline.php:29
+#: patterns/header-with-cta.php:24
+msgid "Main"
+msgstr ""
+
+#: patterns/header-default.php
+msgctxt "Pattern title"
+msgid "Header, default"
+msgstr ""
+
+#: patterns/header-default.php
+msgctxt "Pattern description"
+msgid "Site logo and title on the left, navigation and a search button on the right, over a hairline. The header Osmium ships with."
+msgstr ""
+
+#: patterns/header-default.php:27
+#: patterns/header-search.php:23
+#: patterns/header-tagline.php:31
+#: patterns/hero-search.php:24
+#: patterns/hidden-404.php:22
+#: patterns/hidden-search-header.php:16
+#: patterns/sidebar-search.php:17
+#: patterns/sidebar-search.php:20
+msgid "Search"
+msgstr ""
+
+#: patterns/header-minimal.php
+msgctxt "Pattern title"
+msgid "Header, minimal"
+msgstr ""
+
+#: patterns/header-minimal.php
+msgctxt "Pattern description"
+msgid "Site title on the left and navigation on the right. No search, no border."
+msgstr ""
+
+#: patterns/header-search.php
+msgctxt "Pattern title"
+msgid "Header with an open search field"
+msgstr ""
+
+#: patterns/header-search.php
+msgctxt "Pattern description"
+msgid "Search sits in the open rather than behind an icon. For a site with a deep archive, where finding an old post is the main job."
+msgstr ""
+
+#: patterns/header-search.php:23
+#: patterns/hero-search.php:24
+#: patterns/sidebar-search.php:20
+msgid "Search the archive"
+msgstr ""
+
+#: patterns/header-social.php
+msgctxt "Pattern title"
+msgid "Header with social links"
+msgstr ""
+
+#: patterns/header-social.php
+msgctxt "Pattern description"
+msgid "Site title on the left, with the navigation and a row of social icons on the right. For a writer whose readers also follow along elsewhere."
+msgstr ""
+
+#: patterns/header-stacked.php
+msgctxt "Pattern title"
+msgid "Header with a notice strip"
+msgstr ""
+
+#: patterns/header-stacked.php
+msgctxt "Pattern description"
+msgid "A dark strip for one announcement above the masthead. Edit or delete the strip when the announcement is over."
+msgstr ""
+
+#: patterns/header-stacked.php:17
+msgid "New this week: the tools I kept and the ones I sent back."
+msgstr ""
+
+#: patterns/header-stacked.php:17
+msgid "Read it"
+msgstr ""
+
+#: patterns/header-tagline.php
+msgctxt "Pattern title"
+msgid "Header with tagline"
+msgstr ""
+
+#: patterns/header-tagline.php
+msgctxt "Pattern description"
+msgid "Site title with the tagline beneath it on the left, and the navigation and a search button on the right. Set the tagline under Settings, General."
+msgstr ""
+
+#: patterns/header-tagline.php:31
+msgid "Search the site"
+msgstr ""
+
+#: patterns/header-with-cta.php
+msgctxt "Pattern title"
+msgid "Header with a call to action"
+msgstr ""
+
+#: patterns/header-with-cta.php
+msgctxt "Pattern description"
+msgid "Site title, navigation, and one button. For a site that wants readers to subscribe or get in touch from every page."
+msgstr ""
+
+#: patterns/hero-centered.php
+msgctxt "Pattern title"
+msgid "Opener, centered"
+msgstr ""
+
+#: patterns/hero-centered.php
+msgctxt "Pattern description"
+msgid "A centered statement with one button and one quieter link beside it. For a launch page or anything with a single clear next step."
+msgstr ""
+
+#: patterns/hero-centered.php:17
+msgid "The honest paragraph is the one readers screenshot."
+msgstr ""
+
+#: patterns/hero-centered.php:21
+msgid "Reviews that say who should skip the thing, not only who should buy it."
+msgstr ""
+
+#: patterns/hero-centered.php:26
+msgid "Read the latest"
+msgstr ""
+
+#: patterns/hero-centered.php:30
+msgid "How I test"
+msgstr ""
+
+#: patterns/hero-cover.php
+msgctxt "Pattern title"
+msgid "Opener, cover image"
+msgstr ""
+
+#: patterns/hero-cover.php
+msgctxt "Pattern description"
+msgid "A full-screen image under a dark overlay, with a headline, one line of support, and two buttons. For a home or landing page that should open on a picture."
+msgstr ""
+
+#: patterns/hero-cover.php:17
+msgid "Reviews written after a month of daily use"
+msgstr ""
+
+#: patterns/hero-cover.php:21
+msgid "Everything here sat on my desk for thirty days before I wrote a word about it. The things that did not last that long got the shortest reviews."
+msgstr ""
+
+#: patterns/hero-cover.php:26
+msgid "Read the latest reviews"
+msgstr ""
+
+#: patterns/hero-cover.php:30
+msgid "See how I test"
+msgstr ""
+
+#: patterns/hero-featured-cover.php
+msgctxt "Pattern title"
+msgid "Opener, newest post as a cover"
+msgstr ""
+
+#: patterns/hero-featured-cover.php
+msgctxt "Pattern description"
+msgid "The newest post shown full width over its own featured image, with its title, excerpt, and date. For a front page that always leads with the latest piece."
+msgstr ""
+
+#: patterns/hero-featured-cover.php:29
+msgid "No posts yet. Publish one with a featured image and it will fill this space."
+msgstr ""
+
+#: patterns/hero-image-below.php
+msgctxt "Pattern title"
+msgid "Opener with a wide image"
+msgstr ""
+
+#: patterns/hero-image-below.php
+msgctxt "Pattern description"
+msgid "A centered headline, one line of support, and two buttons, with a wide image underneath. For a landing page where the picture should follow the promise."
+msgstr ""
+
+#: patterns/hero-image-below.php:17
+msgid "A newsletter about the business of writing"
+msgstr ""
+
+#: patterns/hero-image-below.php:21
+msgid "One issue every Tuesday on rates, contracts, and the tools I use to get paid. Read by 9,400 working writers."
+msgstr ""
+
+#: patterns/hero-image-below.php:26
+#: patterns/newsletter-card.php:26
+msgid "Subscribe for free"
+msgstr ""
+
+#: patterns/hero-image-below.php:30
+msgid "Read a recent issue"
+msgstr ""
+
+#: patterns/hero-latest-post.php
+msgctxt "Pattern title"
+msgid "Opener, the newest post"
+msgstr ""
+
+#: patterns/hero-latest-post.php
+msgctxt "Pattern description"
+msgid "Leads with whatever you published last, so the top of the page changes on its own. For a site where the writing is the product."
+msgstr ""
+
+#: patterns/hero-latest-post.php:43
+msgid "Nothing published yet"
+msgstr ""
+
+#: patterns/hero-latest-post.php:47
+msgid "Your newest post will take this spot the moment you publish it."
+msgstr ""
+
+#: patterns/hero-magazine.php
+msgctxt "Pattern title"
+msgid "Opener, magazine front"
+msgstr ""
+
+#: patterns/hero-magazine.php
+msgctxt "Pattern description"
+msgid "The newest post as a large lead with its image, and the three posts before it listed alongside. For a front page that changes every time you publish."
+msgstr ""
+
+#: patterns/hero-magazine.php:37
+msgid "No posts yet. Publish one and it will lead this page."
+msgstr ""
+
+#: patterns/hero-magazine.php:55
+msgid "The three posts before the newest one will be listed here once they are published."
+msgstr ""
+
+#: patterns/hero-newsletter.php
+msgctxt "Pattern title"
+msgid "Hero with newsletter slot"
+msgstr ""
+
+#: patterns/hero-newsletter.php
+msgctxt "Pattern description"
+msgid "A page opener with a promise and room for a signup form. Replace the button with your form plugin's block to collect addresses in place."
+msgstr ""
+
+#: patterns/hero-newsletter.php:17
+#: patterns/page-start-here.php:69
+msgid "One email a week. The tools I kept and the ones I returned."
+msgstr ""
+
+#: patterns/hero-newsletter.php:21
+#: patterns/page-start-here.php:73
+msgid "No sponsor slots, no roundup filler. Unsubscribe from the footer of every issue."
+msgstr ""
+
+#: patterns/hero-product.php
+msgctxt "Pattern title"
+msgid "Opener for a book or course"
+msgstr ""
+
+#: patterns/hero-product.php
+msgctxt "Pattern description"
+msgid "A framed cover beside the title, a short promise, three things the buyer gets, and two buttons. For the page that sells a book, a course, or a paid guide."
+msgstr ""
+
+#: patterns/hero-product.php:25
+msgid "Write reviews people act on"
+msgstr ""
+
+#: patterns/hero-product.php:29
+msgid "A six-week course on testing products, keeping notes, and writing a verdict you would defend in the comments."
+msgstr ""
+
+#: patterns/hero-product.php:34
+msgid "Twelve lessons, none longer than twenty minutes"
+msgstr ""
+
+#: patterns/hero-product.php:38
+msgid "The testing log and scoring sheet I use for every review"
+msgstr ""
+
+#: patterns/hero-product.php:42
+msgid "Two rounds of written feedback on a review of your own"
+msgstr ""
+
+#: patterns/hero-product.php:48
+msgid "Enroll for $149"
+msgstr ""
+
+#: patterns/hero-product.php:52
+msgid "Read the first lesson free"
+msgstr ""
+
+#: patterns/hero-product.php:57
+msgid "A new group starts on the first Monday of each month. Full refund within 14 days."
+msgstr ""
+
+#: patterns/hero-search.php
+msgctxt "Pattern title"
+msgid "Opener with search"
+msgstr ""
+
+#: patterns/hero-search.php
+msgctxt "Pattern description"
+msgid "A centered headline, one line of support, a search field, and the most used categories below it. For an archive large enough that readers arrive looking for something specific."
+msgstr ""
+
+#: patterns/hero-search.php:17
+msgid "Search eleven years of reviews"
+msgstr ""
+
+#: patterns/hero-search.php:21
+msgid "More than 600 reviews and buying guides. Search by product, by brand, or by the problem you are trying to solve."
+msgstr ""
+
+#: patterns/hero-search.php:24
+msgid "Try standing desk or USB microphone"
+msgstr ""
+
+#: patterns/hero-search.php:28
+msgid "Popular topics:"
+msgstr ""
+
+#: patterns/hero-split.php
+msgctxt "Pattern title"
+msgid "Opener, text beside an image"
+msgstr ""
+
+#: patterns/hero-split.php
+msgctxt "Pattern description"
+msgid "A statement on one side and a picture on the other. The placeholder image is theme-owned; swap in your own."
+msgstr ""
+
+#: patterns/hero-split.php:20
+msgid "Tools tested for months, not for an afternoon."
+msgstr ""
+
+#: patterns/hero-split.php:24
+msgid "Every recommendation here was paid for out of my own pocket and used every working day before it got written up."
+msgstr ""
+
+#: patterns/hero-split.php:29
+msgid "Start reading"
+msgstr ""
+
+#: patterns/hero-statement.php
+msgctxt "Pattern title"
+msgid "Opener, one statement"
+msgstr ""
+
+#: patterns/hero-statement.php
+msgctxt "Pattern description"
+msgid "One sentence at full size and nothing else. For an essayist who would rather the writing did the introducing."
+msgstr ""
+
+#: patterns/hero-statement.php:17
+#: patterns/page-homepage.php:19
+msgid "Notes on writing, tools, and the business of publishing."
+msgstr ""
+
+#: patterns/hero-statement.php:21
+msgid "Start with the most read essay"
+msgstr ""
+
+#: patterns/hero-topics.php
+msgctxt "Pattern title"
+msgid "Opener with topics"
+msgstr ""
+
+#: patterns/hero-topics.php
+msgctxt "Pattern description"
+msgid "A headline and lead on the left, and the category list with post counts on the right. For a site organized by subject rather than by date."
+msgstr ""
+
+#: patterns/hero-topics.php:19
+msgid "Notes on the tools of the writing trade"
+msgstr ""
+
+#: patterns/hero-topics.php:23
+msgid "Keyboards, editors, newsletter platforms, and the habits around them. Pick a topic to see everything I have written on it, newest first."
+msgstr ""
+
+#: patterns/hidden-404.php
+msgctxt "Pattern title"
+msgid "404 content"
+msgstr ""
+
+#: patterns/hidden-404.php
+msgctxt "Pattern description"
+msgid "The body of the 404 page: a short apology, a search box, the topic list, and the latest posts."
+msgstr ""
+
+#: patterns/hidden-404.php:15
+msgid "That page is gone"
+msgstr ""
+
+#: patterns/hidden-404.php:19
+msgid "The link may be old, or the post may have moved. Try a search, pick a topic, or start with one of the recent pieces below."
+msgstr ""
+
+#: patterns/hidden-404.php:22
+msgid "Search this site"
+msgstr ""
+
+#: patterns/hidden-404.php:43
+msgid "Recent posts"
+msgstr ""
+
+#: patterns/hidden-front-featured.php
+msgctxt "Pattern title"
+msgid "Featured story with a secondary list"
+msgstr ""
+
+#: patterns/hidden-front-featured.php
+msgctxt "Pattern description"
+msgid "The lead story beside the three posts after it. Used by the front page."
+msgstr ""
+
+#: patterns/hidden-front-featured.php:38
+msgid "Publish your first post and it will appear here."
+msgstr ""
+
+#: patterns/hidden-front-featured.php:46
+msgid "Also this week"
+msgstr ""
+
+#: patterns/hidden-front-featured.php:66
+msgid "Your next few posts will line up here."
+msgstr ""
+
+#: patterns/hidden-front-latest.php
+msgctxt "Pattern title"
+msgid "More posts grid"
+msgstr ""
+
+#: patterns/hidden-front-latest.php
+msgctxt "Pattern description"
+msgid "The post grid below the front page lead, offset so it does not repeat the four posts above it."
+msgstr ""
+
+#: patterns/hidden-front-latest.php:16
+msgid "More reading"
+msgstr ""
+
+#: patterns/hidden-front-latest.php:20
+msgid "Everything in the archive"
+msgstr ""
+
+#: patterns/hidden-front-latest.php:43
+msgid "More posts will show up here as you publish them."
+msgstr ""
+
+#: patterns/hidden-post-grid.php
+msgctxt "Pattern title"
+msgid "Post grid for archives"
+msgstr ""
+
+#: patterns/hidden-post-grid.php
+msgctxt "Pattern description"
+msgid "The main loop as a grid of cards with pagination. Used by the blog index and category archives."
+msgstr ""
+
+#: patterns/hidden-post-grid.php:32
+#: patterns/hidden-post-list-compact.php:24
+#: patterns/hidden-post-list.php:32
+msgid "Nothing here yet. Try a search, or head back to the homepage."
+msgstr ""
+
+#: patterns/hidden-post-list-compact.php
+msgctxt "Pattern title"
+msgid "Compact post list for archives"
+msgstr ""
+
+#: patterns/hidden-post-list-compact.php
+msgctxt "Pattern description"
+msgid "The main loop as one line per post, date then title, with pagination. Used by tag and date archives."
+msgstr ""
+
+#: patterns/hidden-post-list.php
+msgctxt "Pattern title"
+msgid "Post list"
+msgstr ""
+
+#: patterns/hidden-post-list.php
+msgctxt "Pattern description"
+msgid "The main post loop with pagination. Used by index, home, archive, and search."
+msgstr ""
+
+#: patterns/hidden-post-navigation.php
+msgctxt "Pattern title"
+msgid "Post navigation"
+msgstr ""
+
+#: patterns/hidden-post-navigation.php
+msgctxt "Pattern description"
+msgid "Previous and next post links for the bottom of a single post."
+msgstr ""
+
+#: patterns/hidden-post-navigation.php:14
+msgid "Previous"
+msgstr ""
+
+#: patterns/hidden-post-navigation.php:16
+msgid "Next"
+msgstr ""
+
+#: patterns/hidden-privacy-header.php
+msgctxt "Pattern title"
+msgid "Privacy page header"
+msgstr ""
+
+#: patterns/hidden-privacy-header.php
+msgctxt "Pattern description"
+msgid "The page title with the date the policy last changed."
+msgstr ""
+
+#: patterns/hidden-privacy-header.php:18
+msgid "Last updated"
+msgstr ""
+
+#: patterns/hidden-search-header.php
+msgctxt "Pattern title"
+msgid "Search results header"
+msgstr ""
+
+#: patterns/hidden-search-header.php
+msgctxt "Pattern description"
+msgid "The search term as the page heading, with a box to search again."
+msgstr ""
+
+#: patterns/hidden-search-header.php:16
+msgid "Search again"
+msgstr ""
+
+#: patterns/hidden-search-results.php
+msgctxt "Pattern title"
+msgid "Search results"
+msgstr ""
+
+#: patterns/hidden-search-results.php
+msgctxt "Pattern description"
+msgid "The search loop: a result count, each match with its excerpt, pagination, and topic links when nothing matches."
+msgstr ""
+
+#: patterns/hidden-search-results.php:33
+msgid "Nothing matched that search. Try a shorter phrase, or one word you remember from the title."
+msgstr ""
+
+#: patterns/image-full.php
+msgctxt "Pattern title"
+msgid "Full-width image"
+msgstr ""
+
+#: patterns/image-full.php
+msgctxt "Pattern description"
+msgid "An edge-to-edge image with a short caption under it at reading width. Good between long sections of an essay or a photo story."
+msgstr ""
+
+#: patterns/image-full.php:21
+msgid "The desk at the end of a thirty-day test, before anything gets packed away."
+msgstr ""
+
+#: patterns/media-text-rows.php
+msgctxt "Pattern title"
+msgid "Image and text, alternating"
+msgstr ""
+
+#: patterns/media-text-rows.php
+msgctxt "Pattern description"
+msgid "Two image and text rows, the second with the image on the right, each with a heading, a short paragraph, and a link."
+msgstr ""
+
+#: patterns/media-text-rows.php:17
+msgid "How the work gets done"
+msgstr ""
+
+#: patterns/media-text-rows.php:22
+msgid "A month of daily use comes first"
+msgstr ""
+
+#: patterns/media-text-rows.php:26
+msgid "Nothing gets written up until it has been on the desk for four weeks. The notes from that month become the section on what does not work."
+msgstr ""
+
+#: patterns/media-text-rows.php:30
+msgid "Read how testing works"
+msgstr ""
+
+#: patterns/media-text-rows.php:36
+msgid "Every number names its conditions"
+msgstr ""
+
+#: patterns/media-text-rows.php:40
+msgid "Battery life, noise, and weight are measured the same way each time, and the method sits right next to the result."
+msgstr ""
+
+#: patterns/media-text-rows.php:44
+msgid "See the measurement notes"
+msgstr ""
+
+#: patterns/mentions.php
+msgctxt "Pattern title"
+msgid "Mentioned in"
+msgstr ""
+
+#: patterns/mentions.php
+msgctxt "Pattern description"
+msgid "A quiet row of publication names for places that have written about the site. List only places that actually did."
+msgstr ""
+
+#: patterns/mentions.php:17
+msgid "Mentioned in"
+msgstr ""
+
+#: patterns/mentions.php:22
+msgid "The Northfield Review"
+msgstr ""
+
+#: patterns/mentions.php:26
+msgid "Margin Notes"
+msgstr ""
+
+#: patterns/mentions.php:30
+msgid "Desk and Lamp"
+msgstr ""
+
+#: patterns/mentions.php:34
+msgid "The Weekly Ledger"
+msgstr ""
+
+#: patterns/mentions.php:38
+msgid "Common Type"
+msgstr ""
+
+#: patterns/newsletter-card.php
+msgctxt "Pattern title"
+msgid "Newsletter card"
+msgstr ""
+
+#: patterns/newsletter-card.php
+msgctxt "Pattern description"
+msgid "A signup card at reading width with one line on what subscribers get and a note on how often it arrives."
+msgstr ""
+
+#: patterns/newsletter-card.php:17
+msgid "The Sunday email"
+msgstr ""
+
+#: patterns/newsletter-card.php:21
+msgid "Every review from the week, one thing I stopped using, and nothing else."
+msgstr ""
+
+#: patterns/newsletter-card.php:31
+msgid "Sent once a week, on Sunday morning. Unsubscribe in one click."
+msgstr ""
+
+#: patterns/page-about.php
+msgctxt "Pattern title"
+msgid "About page"
+msgstr ""
+
+#: patterns/page-about.php
+msgctxt "Pattern description"
+msgid "Who writes the site, how the work gets done, and how it pays for itself. The disclosure section is the part readers actually look for."
+msgstr ""
+
+#: patterns/page-about.php:23
+msgid "I build things, use them for a while, and then write down what actually happened."
+msgstr ""
+
+#: patterns/page-about.php:29
+msgid "How the reviews work"
+msgstr ""
+
+#: patterns/page-about.php:33
+msgid "Nothing gets written up until it has been in daily use for at least a month. If it leaves the desk before then, that becomes the review. Every measurement here was taken with the same gear in the same room, and the conditions are named next to the number."
+msgstr ""
+
+#: patterns/page-about.php:37
+#: patterns/two-column-prose.php:19
+msgid "How this is paid for"
+msgstr ""
+
+#: patterns/page-about.php:41
+msgid "Some links earn a commission when you buy through them. That never changes a verdict, and the section on what does not work is never shortened for anyone. Products are bought at retail unless a review says otherwise, in which case it says so at the top."
+msgstr ""
+
+#: patterns/page-advertise.php
+msgctxt "Pattern title"
+msgid "Advertise page"
+msgstr ""
+
+#: patterns/page-advertise.php
+msgctxt "Pattern description"
+msgid "A media kit as a page: who reads the site, what a sponsorship includes, what you turn down, and one way to get in touch. Stating the refusals up front filters the wrong inquiries."
+msgstr ""
+
+#: patterns/page-advertise.php:19
+msgid "Advertise"
+msgstr ""
+
+#: patterns/page-advertise.php:23
+msgid "One sponsor per newsletter issue, booked about six weeks ahead. The readers are writers and small publishers who buy their own tools."
+msgstr ""
+
+#: patterns/page-advertise.php:31
+msgid "What a sponsorship includes"
+msgstr ""
+
+#: patterns/page-advertise.php:36
+msgid "The top slot in one weekly newsletter issue"
+msgstr ""
+
+#: patterns/page-advertise.php:40
+msgid "A line in the footer of every post published that week"
+msgstr ""
+
+#: patterns/page-advertise.php:44
+msgid "One round of edits on your copy before it goes out"
+msgstr ""
+
+#: patterns/page-advertise.php:48
+msgid "A report with opens and clicks seven days after the send"
+msgstr ""
+
+#: patterns/page-advertise.php:53
+msgid "What I do not accept"
+msgstr ""
+
+#: patterns/page-advertise.php:57
+msgid "Crypto, gambling, payday loans, and anything I would not use myself. Sponsors never see a review before it is published, and a slot never buys a mention inside one."
+msgstr ""
+
+#: patterns/page-advertise.php:62
+msgid "Email about open dates"
+msgstr ""
+
+#: patterns/page-coming-soon.php
+msgctxt "Pattern title"
+msgid "Coming soon page"
+msgstr ""
+
+#: patterns/page-coming-soon.php
+msgctxt "Pattern description"
+msgid "A single centered message for a section or site that is not open yet, with one button to hear when it is. Point the button at your signup form."
+msgstr ""
+
+#: patterns/page-coming-soon.php:20
+msgid "The reviews desk opens in October"
+msgstr ""
+
+#: patterns/page-coming-soon.php:24
+msgid "Every product gets a month of daily use before it is written up, so the first ten reviews are still being tested."
+msgstr ""
+
+#: patterns/page-coming-soon.php:29
+msgid "Tell me when it launches"
+msgstr ""
+
+#: patterns/page-contact.php
+msgctxt "Pattern title"
+msgid "Contact page"
+msgstr ""
+
+#: patterns/page-contact.php
+msgctxt "Pattern description"
+msgid "How to reach you, split by reason so each message lands in the right pile, followed by answers to the questions people email about first."
+msgstr ""
+
+#: patterns/page-contact.php:19
+msgid "Contact"
+msgstr ""
+
+#: patterns/page-contact.php:23
+msgid "I read every message myself and reply to most within two working days. Pick the address that fits your reason and it reaches the right pile faster."
+msgstr ""
+
+#: patterns/page-contact.php:31
+msgid "Corrections"
+msgstr ""
+
+#: patterns/page-contact.php:35
+msgid "Something in a post is wrong or out of date. Name the page and what changed, and the fix goes in with a dated note."
+msgstr ""
+
+#: patterns/page-contact.php:39
+msgid "corrections@example.com"
+msgstr ""
+
+#: patterns/page-contact.php:45
+msgid "Sponsorships"
+msgstr ""
+
+#: patterns/page-contact.php:49
+msgid "Read the advertise page first. It lists what a slot includes, what it costs, and what I turn down."
+msgstr ""
+
+#: patterns/page-contact.php:53
+msgid "partners@example.com"
+msgstr ""
+
+#: patterns/page-contact.php:59
+msgid "Everything else"
+msgstr ""
+
+#: patterns/page-contact.php:63
+msgid "Interviews, speaking, or a note that a post helped. These can take up to a week to answer."
+msgstr ""
+
+#: patterns/page-contact.php:67
+msgid "hello@example.com"
+msgstr ""
+
+#: patterns/page-disclosure.php
+msgctxt "Pattern title"
+msgid "Affiliate disclosure page"
+msgstr ""
+
+#: patterns/page-disclosure.php
+msgctxt "Pattern description"
+msgid "A plain statement of how the site makes money and what that money does not touch. Link it from every review and from the footer."
+msgstr ""
+
+#: patterns/page-disclosure.php:19
+msgid "Affiliate disclosure"
+msgstr ""
+
+#: patterns/page-disclosure.php:23
+msgid "How this site earns money"
+msgstr ""
+
+#: patterns/page-disclosure.php:27
+msgid "The site pays for itself in three ways:"
+msgstr ""
+
+#: patterns/page-disclosure.php:32
+msgid "Affiliate commissions when you buy through a link in a review or guide"
+msgstr ""
+
+#: patterns/page-disclosure.php:36
+msgid "One sponsor per newsletter issue, always labeled as a sponsor"
+msgstr ""
+
+#: patterns/page-disclosure.php:40
+msgid "Paid memberships from readers who want the archive"
+msgstr ""
+
+#: patterns/page-disclosure.php:45
+msgid "When you buy through an affiliate link, you pay the same price. The retailer pays me a share of the sale, usually between 1 and 8 percent."
+msgstr ""
+
+#: patterns/page-disclosure.php:49
+msgid "What that does not change"
+msgstr ""
+
+#: patterns/page-disclosure.php:53
+msgid "A commission never changes a verdict. The section on what does not work is never shortened, and a product that pays more is never ranked above one that works better. Sponsors do not see reviews before they are published."
+msgstr ""
+
+#: patterns/page-disclosure.php:57
+msgid "How products are chosen"
+msgstr ""
+
+#: patterns/page-disclosure.php:61
+msgid "Most of what I review is bought at retail with my own money. Nothing gets written up until it has been in daily use for at least a month. If a company sent the product for free, the review says so in its first paragraph."
+msgstr ""
+
+#: patterns/page-disclosure.php:65
+msgid "Questions"
+msgstr ""
+
+#: patterns/page-disclosure.php:69
+msgid "If a link or a review looks off, write to me and I will explain how it was handled. Corrections are dated and noted at the end of the post they fix."
+msgstr ""
+
+#: patterns/page-header.php
+msgctxt "Pattern title"
+msgid "Page header"
+msgstr ""
+
+#: patterns/page-header.php
+msgctxt "Pattern description"
+msgid "A compact title for inner pages, with the page name, one line of context, and a thin rule before the content starts."
+msgstr ""
+
+#: patterns/page-header.php:17
+msgid "Tools I pay for"
+msgstr ""
+
+#: patterns/page-header.php:21
+msgid "The software behind this site, what each one costs a year, and what I would cancel first."
+msgstr ""
+
+#: patterns/page-homepage.php
+msgctxt "Pattern title"
+msgid "Homepage for a publication"
+msgstr ""
+
+#: patterns/page-homepage.php
+msgctxt "Pattern description"
+msgid "A front page that leads with what the site is, then the latest posts and the topics behind them. Assign it the \"Page, no title\" template so the full-width sections reach the edge."
+msgstr ""
+
+#: patterns/page-homepage.php:23
+msgid "One piece a week from someone who builds the tools he writes about. No sponsors in the body, and a section on what does not work in every review."
+msgstr ""
+
+#: patterns/page-link-in-bio.php
+msgctxt "Pattern title"
+msgid "Link in bio page"
+msgstr ""
+
+#: patterns/page-link-in-bio.php
+msgctxt "Pattern description"
+msgid "One narrow column with a photo, your name, one line, and a stack of buttons. The page to put in a social profile instead of a third-party link service."
+msgstr ""
+
+#: patterns/page-link-in-bio.php:24
+msgid "Sam Lowell"
+msgstr ""
+
+#: patterns/page-link-in-bio.php:28
+msgid "I test writing tools for a month, then write down what happened."
+msgstr ""
+
+#: patterns/page-link-in-bio.php:34
+msgid "Read the latest review"
+msgstr ""
+
+#: patterns/page-link-in-bio.php:38
+msgid "Get the Sunday newsletter"
+msgstr ""
+
+#: patterns/page-link-in-bio.php:42
+msgid "See the tools I use"
+msgstr ""
+
+#: patterns/page-link-in-bio.php:46
+msgid "Watch the video reviews"
+msgstr ""
+
+#: patterns/page-link-in-bio.php:50
+msgid "Book a 30-minute call"
+msgstr ""
+
+#: patterns/page-newsletter.php
+msgctxt "Pattern title"
+msgid "Newsletter landing page"
+msgstr ""
+
+#: patterns/page-newsletter.php
+msgctxt "Pattern description"
+msgid "A page with one job. Replace the button in the hero with your form plugin's block to collect addresses without leaving the page."
+msgstr ""
+
+#: patterns/page-newsletter.php:21
+msgid "What lands in your inbox"
+msgstr ""
+
+#: patterns/page-newsletter.php:26
+msgid "One thing I bought or tried, and whether it stayed"
+msgstr ""
+
+#: patterns/page-newsletter.php:30
+msgid "A short note on something that broke and how it got fixed"
+msgstr ""
+
+#: patterns/page-newsletter.php:34
+msgid "Links worth your time, with a sentence on why"
+msgstr ""
+
+#: patterns/page-portfolio.php
+msgctxt "Pattern title"
+msgid "Portfolio page"
+msgstr ""
+
+#: patterns/page-portfolio.php
+msgctxt "Pattern description"
+msgid "Six projects in a grid, each with an image, a name, and one line on what changed because of it. Swap the placeholder images for your own screenshots or covers."
+msgstr ""
+
+#: patterns/page-portfolio.php:19
+msgid "Selected work"
+msgstr ""
+
+#: patterns/page-portfolio.php:23
+msgid "Six projects from the last three years, picked because each one changed how I work. Ask for the full list and I will send it."
+msgstr ""
+
+#: patterns/page-portfolio.php:35
+msgid "A keyboard review series"
+msgstr ""
+
+#: patterns/page-portfolio.php:39
+msgid "Nine reviews over two years, each one tested for a month first."
+msgstr ""
+
+#: patterns/page-portfolio.php:49
+msgid "A newsletter redesign"
+msgstr ""
+
+#: patterns/page-portfolio.php:53
+msgid "Cut each issue from 3,000 words to 900, and open rates held at 52 percent."
+msgstr ""
+
+#: patterns/page-portfolio.php:63
+msgid "Pricing page copy for a writing app"
+msgstr ""
+
+#: patterns/page-portfolio.php:67
+msgid "Rewritten in a week. Trial signups rose 18 percent the month after."
+msgstr ""
+
+#: patterns/page-portfolio.php:77
+msgid "A style guide for a small newsroom"
+msgstr ""
+
+#: patterns/page-portfolio.php:81
+msgid "Twenty pages, one rule per page, and still in use three years later."
+msgstr ""
+
+#: patterns/page-portfolio.php:91
+msgid "Show notes for a podcast"
+msgstr ""
+
+#: patterns/page-portfolio.php:95
+msgid "Sixty episodes summarized, each with timestamps and every link checked."
+msgstr ""
+
+#: patterns/page-portfolio.php:105
+msgid "An annual reader survey"
+msgstr ""
+
+#: patterns/page-portfolio.php:109
+msgid "Designed, run, and written up for 4,200 respondents in six weeks."
+msgstr ""
+
+#: patterns/page-start-here.php
+msgctxt "Pattern title"
+msgid "Start here page"
+msgstr ""
+
+#: patterns/page-start-here.php
+msgctxt "Pattern description"
+msgid "The page to link from your About page and your newsletter welcome email. It points a first-time reader at three posts, then the topics, then the signup."
+msgstr ""
+
+#: patterns/page-start-here.php:19
+msgid "Start here"
+msgstr ""
+
+#: patterns/page-start-here.php:23
+msgid "This site reviews writing tools and explains how small publications pay for themselves. If you are new, these three posts are the fastest way to see whether it is for you."
+msgstr ""
+
+#: patterns/page-start-here.php:29
+msgid "Read these first"
+msgstr ""
+
+#: patterns/page-start-here.php:35
+msgid "How I test a product for a month before reviewing it"
+msgstr ""
+
+#: patterns/page-start-here.php:39
+msgid "The method behind every verdict on this site, including what gets a product sent back early."
+msgstr ""
+
+#: patterns/page-start-here.php:45
+msgid "The tools I pay for, and what each one costs"
+msgstr ""
+
+#: patterns/page-start-here.php:49
+msgid "The whole stack grouped by job, with the one I would cancel first if money got tight."
+msgstr ""
+
+#: patterns/page-start-here.php:55
+msgid "What a small newsletter earned in its first year"
+msgstr ""
+
+#: patterns/page-start-here.php:59
+msgid "Real numbers from the first twelve months, including the four that lost money."
+msgstr ""
+
+#: patterns/page-tools.php
+msgctxt "Pattern title"
+msgid "Tools and resources page"
+msgstr ""
+
+#: patterns/page-tools.php
+msgctxt "Pattern description"
+msgid "The page people ask for by name. What you actually use, grouped by job, with a line on why each one earned its place. Link out through managed short links rather than raw affiliate URLs."
+msgstr ""
+
+#: patterns/page-tools.php:19
+msgid "What I actually use"
+msgstr ""
+
+#: patterns/page-tools.php:23
+msgid "Everything here is something I pay for and would buy again this week. Prices move, so these link to the live listing instead of quoting a number that will be wrong by spring."
+msgstr ""
+
+#: patterns/page-tools.php:29
+msgid "Writing and publishing"
+msgstr ""
+
+#: patterns/page-tools.php:35
+msgid "The editor"
+msgstr ""
+
+#: patterns/page-tools.php:39
+msgid "Bought once, no subscription, and the export format is one I can still open in ten years."
+msgstr ""
+
+#: patterns/page-tools.php:43
+#: patterns/page-tools.php:57
+#: patterns/page-tools.php:71
+#: patterns/post-roundup.php:33
+#: patterns/post-roundup.php:47
+#: patterns/post-roundup.php:61
+#: patterns/review-at-a-glance.php:26
+#: patterns/review-best-for.php:35
+#: patterns/review-best-for.php:53
+#: patterns/review-best-for.php:71
+#: patterns/review-final-verdict.php:26
+#: patterns/review-product-cta.php:29
+#: patterns/review-roundup-item.php:72
+#: patterns/review-verdict.php:64
+msgid "Check the current price"
+msgstr ""
+
+#: patterns/page-tools.php:49
+msgid "The host"
+msgstr ""
+
+#: patterns/page-tools.php:53
+msgid "Held up through a front page spike without a support ticket. That is the whole review."
+msgstr ""
+
+#: patterns/page-tools.php:63
+msgid "The analytics"
+msgstr ""
+
+#: patterns/page-tools.php:67
+msgid "Self hosted and cookie free. Every traffic number quoted on this site comes from it."
+msgstr ""
+
+#: patterns/page-tools.php:79
+msgid "On the desk"
+msgstr ""
+
+#: patterns/page-tools.php:83
+msgid "Item"
+msgstr ""
+
+#: patterns/page-tools.php:83
+msgid "Using since"
+msgstr ""
+
+#: patterns/page-tools.php:83
+msgid "Why it stayed"
+msgstr ""
+
+#: patterns/page-tools.php:83
+msgid "Keyboard"
+msgstr ""
+
+#: patterns/page-tools.php:83
+msgid "2024"
+msgstr ""
+
+#: patterns/page-tools.php:83
+msgid "Quiet enough to share a room"
+msgstr ""
+
+#: patterns/page-tools.php:83
+msgid "Microphone"
+msgstr ""
+
+#: patterns/page-tools.php:83
+msgid "2023"
+msgstr ""
+
+#: patterns/page-tools.php:83
+msgid "Stopped the echo in an untreated room"
+msgstr ""
+
+#: patterns/page-tools.php:83
+msgid "Hub"
+msgstr ""
+
+#: patterns/page-tools.php:83
+msgid "2022"
+msgstr ""
+
+#: patterns/page-tools.php:83
+msgid "Still cool to the touch after three years"
+msgstr ""
+
+#: patterns/page-tools.php:83
+msgid "Bought at retail. Nothing here was sent to me for review."
+msgstr ""
+
+#: patterns/page-work-with-me.php
+msgctxt "Pattern title"
+msgid "Work with me page"
+msgstr ""
+
+#: patterns/page-work-with-me.php
+msgctxt "Pattern description"
+msgid "What you offer, what each service costs, and how a project runs from first email to delivery. Prices on the page save a round of back and forth."
+msgstr ""
+
+#: patterns/page-work-with-me.php:19
+msgid "Work with me"
+msgstr ""
+
+#: patterns/page-work-with-me.php:23
+msgid "I take on four client projects a quarter, all of them writing or editing for publishers. Fixed prices, a start date agreed before we begin, and no contract you cannot leave."
+msgstr ""
+
+#: patterns/page-work-with-me.php:31
+msgid "Content audit"
+msgstr ""
+
+#: patterns/page-work-with-me.php:35
+msgid "I read your last fifty posts and send back a ranked list of what to update, what to merge, and what to delete."
+msgstr ""
+
+#: patterns/page-work-with-me.php:39
+msgid "$900, one time"
+msgstr ""
+
+#: patterns/page-work-with-me.php:45
+msgid "Review writing"
+msgstr ""
+
+#: patterns/page-work-with-me.php:49
+msgid "One long review of a product I use daily for a month first. You get the draft, the test notes, and the photos."
+msgstr ""
+
+#: patterns/page-work-with-me.php:53
+msgid "From $1,400 per review"
+msgstr ""
+
+#: patterns/page-work-with-me.php:59
+msgid "Editing retainer"
+msgstr ""
+
+#: patterns/page-work-with-me.php:63
+msgid "Two posts edited each month and a one hour call. Three months minimum, then month to month."
+msgstr ""
+
+#: patterns/page-work-with-me.php:67
+msgid "$1,800 per month"
+msgstr ""
+
+#: patterns/page-work-with-me.php:81
+msgid "1. Send a short brief"
+msgstr ""
+
+#: patterns/page-work-with-me.php:85
+msgid "A few lines on the site, the readers, and the deadline. No call is needed to get a quote."
+msgstr ""
+
+#: patterns/page-work-with-me.php:91
+msgid "2. Get a fixed quote"
+msgstr ""
+
+#: patterns/page-work-with-me.php:95
+msgid "You get a price and a start date within three working days. The price does not move once you say yes."
+msgstr ""
+
+#: patterns/page-work-with-me.php:101
+msgid "3. Review the draft"
+msgstr ""
+
+#: patterns/page-work-with-me.php:105
+msgid "Work arrives on the agreed date with one round of edits included. Most projects wrap up in two to three weeks."
+msgstr ""
+
+#: patterns/post-comparison.php
+msgctxt "Pattern title"
+msgid "Comparison post"
+msgstr ""
+
+#: patterns/post-comparison.php
+msgctxt "Pattern description"
+msgid "A starting structure for a head-to-head: the answer first, a comparison table, a section on each product, and a clear call on which to choose. Replace each placeholder as you write."
+msgstr ""
+
+#: patterns/post-comparison.php:18
+msgid "Answer the question in the first two sentences: which one you would pick, and for whom. Then say how long you used each one and how you tested them."
+msgstr ""
+
+#: patterns/post-comparison.php:24
+msgid "Product A"
+msgstr ""
+
+#: patterns/post-comparison.php:28
+msgid "Describe what it is like to use day to day, where it beats Product B, and where it falls behind. Use numbers from your testing where you have them."
+msgstr ""
+
+#: patterns/post-comparison.php:32
+msgid "Product B"
+msgstr ""
+
+#: patterns/post-comparison.php:36
+msgid "Follow the same order as the section above so readers can compare the two paragraph by paragraph."
+msgstr ""
+
+#: patterns/post-comparison.php:40
+msgid "Which one to choose"
+msgstr ""
+
+#: patterns/post-comparison.php:46
+msgid "Choose A if"
+msgstr ""
+
+#: patterns/post-comparison.php:51
+msgid "You care most about the thing A does best"
+msgstr ""
+
+#: patterns/post-comparison.php:55
+msgid "The higher price is not a problem"
+msgstr ""
+
+#: patterns/post-comparison.php:59
+msgid "You already use tools from the same maker"
+msgstr ""
+
+#: patterns/post-comparison.php:66
+msgid "Choose B if"
+msgstr ""
+
+#: patterns/post-comparison.php:71
+msgid "You need the feature A does not have"
+msgstr ""
+
+#: patterns/post-comparison.php:75
+msgid "Price matters more to you than polish"
+msgstr ""
+
+#: patterns/post-comparison.php:79
+msgid "You want fewer settings to learn"
+msgstr ""
+
+#: patterns/post-essay.php
+msgctxt "Pattern title"
+msgid "Essay post"
+msgstr ""
+
+#: patterns/post-essay.php
+msgctxt "Pattern description"
+msgid "A starting structure for a long-form essay: a strong opening, the setup, a turn, one quotation, and a close that does not summarize. Replace each placeholder as you write."
+msgstr ""
+
+#: patterns/post-essay.php:18
+msgid "Open with the moment or the claim that started this essay. One or two sentences that make the reader want the third."
+msgstr ""
+
+#: patterns/post-essay.php:22
+msgid "Use the next few paragraphs to set up the argument. Say what most people believe about the subject, and where you first noticed it did not hold."
+msgstr ""
+
+#: patterns/post-essay.php:26
+msgid "Give one concrete example before any abstraction. A date, a place, or a number does more work here than a general point."
+msgstr ""
+
+#: patterns/post-essay.php:30
+msgid "Keep paragraphs short enough to read on a phone. One idea each is a good rule for an essay of any length."
+msgstr ""
+
+#: patterns/post-essay.php:34
+msgid "The part that complicates it"
+msgstr ""
+
+#: patterns/post-essay.php:38
+msgid "Bring in the strongest case against your own view and take it seriously. An essay earns trust when it argues with itself."
+msgstr ""
+
+#: patterns/post-essay.php:43
+msgid "Quote someone who said it better, or who said the opposite. Keep it short enough to read in one breath."
+msgstr ""
+
+#: patterns/post-essay.php:44
+msgid "Name, and where they said it"
+msgstr ""
+
+#: patterns/post-essay.php:48
+msgid "Explain why the quotation matters to your argument instead of letting it stand alone."
+msgstr ""
+
+#: patterns/post-essay.php:52
+msgid "Where that leaves us"
+msgstr ""
+
+#: patterns/post-essay.php:56
+msgid "Draw the threads together. Say what changed in your thinking, and what the reader might do differently."
+msgstr ""
+
+#: patterns/post-essay.php:60
+msgid "Close on a single sentence that sends the reader back into their day with something to think about, and skip the summary."
+msgstr ""
+
+#: patterns/post-how-to.php
+msgctxt "Pattern title"
+msgid "How-to post"
+msgstr ""
+
+#: patterns/post-how-to.php
+msgctxt "Pattern description"
+msgid "A starting structure for a tutorial: what the reader ends up with, what they need, five numbered steps, and what to try when it fails. Replace each placeholder paragraph as you write."
+msgstr ""
+
+#: patterns/post-how-to.php:18
+msgid "Say what the reader will have working by the end, roughly how long it takes, and anything to do first, such as a backup."
+msgstr ""
+
+#: patterns/post-how-to.php:22
+msgid "What you need"
+msgstr ""
+
+#: patterns/post-how-to.php:27
+msgid "The software or account, with the version you tested"
+msgstr ""
+
+#: patterns/post-how-to.php:31
+msgid "Any access the steps assume, such as an admin login"
+msgstr ""
+
+#: patterns/post-how-to.php:35
+msgid "About 20 minutes, start to finish"
+msgstr ""
+
+#: patterns/post-how-to.php:40
+msgid "1. Name the step as an instruction"
+msgstr ""
+
+#: patterns/post-how-to.php:44
+msgid "Explain the step in two to four sentences. Name the exact menu, setting, or command, and add a screenshot when the screen is not obvious."
+msgstr ""
+
+#: patterns/post-how-to.php:48
+msgid "2. Keep each step to one action"
+msgstr ""
+
+#: patterns/post-how-to.php:52
+msgid "If a step needs two verbs to describe it, split it into two steps. Readers follow along one step at a time and lose their place in long ones."
+msgstr ""
+
+#: patterns/post-how-to.php:56
+msgid "3. Say what the reader should see"
+msgstr ""
+
+#: patterns/post-how-to.php:60
+msgid "End each step with the result: the message that appears, the page that loads, or the setting that changes. It tells the reader they did it right."
+msgstr ""
+
+#: patterns/post-how-to.php:64
+msgid "4. Flag the step people get wrong"
+msgstr ""
+
+#: patterns/post-how-to.php:68
+msgid "Every tutorial has one. Say what the common mistake looks like and how to undo it, before the reader makes it."
+msgstr ""
+
+#: patterns/post-how-to.php:72
+msgid "5. Check that it worked"
+msgstr ""
+
+#: patterns/post-how-to.php:76
+msgid "Give the reader one test that proves the whole thing works, such as a page to load or a message to send to themselves."
+msgstr ""
+
+#: patterns/post-how-to.php:80
+msgid "If it does not work"
+msgstr ""
+
+#: patterns/post-how-to.php:84
+msgid "List the two or three failures readers actually report, with the fix for each. If a step breaks on a specific version, name the version."
+msgstr ""
+
+#: patterns/post-interview.php
+msgctxt "Pattern title"
+msgid "Interview post"
+msgstr ""
+
+#: patterns/post-interview.php
+msgctxt "Pattern description"
+msgid "A starting structure for a question and answer interview: a short introduction, five questions as headings, and one pull quote for the line readers will share. Replace each placeholder as you write."
+msgstr ""
+
+#: patterns/post-interview.php:18
+msgid "Introduce the guest in two or three sentences: who they are, what they make, and why their view on this topic is worth reading. Say when and how the conversation happened."
+msgstr ""
+
+#: patterns/post-interview.php:22
+msgid "How did you start writing about this?"
+msgstr ""
+
+#: patterns/post-interview.php:26
+msgid "Use the answer as given, lightly edited. Cut filler and repetition, never opinions."
+msgstr ""
+
+#: patterns/post-interview.php:30
+msgid "What does a normal working week look like?"
+msgstr ""
+
+#: patterns/post-interview.php:34
+msgid "Break a long answer into short paragraphs wherever the subject changes."
+msgstr ""
+
+#: patterns/post-interview.php:38
+msgid "A second paragraph like this one keeps a long answer readable on a phone."
+msgstr ""
+
+#: patterns/post-interview.php:42
+msgid "Pull the strongest line of the interview here, word for word, so a skimming reader stops."
+msgstr ""
+
+#: patterns/post-interview.php:42
+msgid "Guest name"
+msgstr ""
+
+#: patterns/post-interview.php:46
+msgid "What is one tool you would not give up?"
+msgstr ""
+
+#: patterns/post-interview.php:50
+msgid "When the guest names a product, a person, or a book, link it on first mention."
+msgstr ""
+
+#: patterns/post-interview.php:54
+msgid "What did you get wrong early on?"
+msgstr ""
+
+#: patterns/post-interview.php:58
+msgid "Leave in the answer that surprised you. It is usually the one readers quote back to you."
+msgstr ""
+
+#: patterns/post-interview.php:62
+msgid "What are you working on next?"
+msgstr ""
+
+#: patterns/post-interview.php:66
+msgid "End on something concrete: a date, a project, or a place where readers can follow the guest."
+msgstr ""
+
+#: patterns/post-news.php
+msgctxt "Pattern title"
+msgid "News post"
+msgstr ""
+
+#: patterns/post-news.php
+msgctxt "Pattern description"
+msgid "A starting structure for a news post: the story in the lead, what happened, why it matters, what to do now, and the sources behind it. Replace each placeholder as you write."
+msgstr ""
+
+#: patterns/post-news.php:18
+msgid "Write the news in one or two sentences: who did what, when, and what it means for the reader. Someone who reads only this paragraph should have the story."
+msgstr ""
+
+#: patterns/post-news.php:22
+msgid "What happened"
+msgstr ""
+
+#: patterns/post-news.php:26
+msgid "Give the facts in order, with dates, names, and numbers. Attribute anything you did not see yourself."
+msgstr ""
+
+#: patterns/post-news.php:30
+msgid "Why it matters"
+msgstr ""
+
+#: patterns/post-news.php:34
+msgid "Explain who this affects and by how much. Compare it to what came before so the reader can judge the size of the change."
+msgstr ""
+
+#: patterns/post-news.php:38
+msgid "What to do now"
+msgstr ""
+
+#: patterns/post-news.php:42
+msgid "Tell the reader what, if anything, to do: a setting to change, a deadline to note, or a reason to wait."
+msgstr ""
+
+#: patterns/post-news.php:46
+msgid "Sources"
+msgstr ""
+
+#: patterns/post-news.php:51
+msgid "The original announcement or filing"
+msgstr ""
+
+#: patterns/post-news.php:55
+msgid "Independent confirmation from a second outlet"
+msgstr ""
+
+#: patterns/post-news.php:59
+msgid "Earlier coverage of the story on this site"
+msgstr ""
+
+#: patterns/post-review.php
+msgctxt "Pattern title"
+msgid "Review post"
+msgstr ""
+
+#: patterns/post-review.php
+msgctxt "Pattern description"
+msgid "A starting structure for a product review: the verdict first, then what it is, what works, what does not, who should buy it, the specs, and a link out. Replace each placeholder paragraph as you write."
+msgstr ""
+
+#: patterns/post-review.php:20
+msgid "What it is"
+msgstr ""
+
+#: patterns/post-review.php:24
+msgid "Say what the product is, who makes it, what it costs, and how long you used it before writing this. Two or three sentences is enough."
+msgstr ""
+
+#: patterns/post-review.php:28
+#: patterns/review-pros-cons.php:18
+#: patterns/review-roundup-item.php:31
+#: patterns/review-verdict.php:27
+msgid "What works"
+msgstr ""
+
+#: patterns/post-review.php:32
+msgid "Name the two or three things that made you keep using it, and put a number or a moment on each: days of battery, a deadline it saved, a task it made faster."
+msgstr ""
+
+#: patterns/post-review.php:36
+#: patterns/review-pros-cons.php:38
+#: patterns/review-roundup-item.php:51
+#: patterns/review-verdict.php:47
+msgid "What does not"
+msgstr ""
+
+#: patterns/post-review.php:40
+msgid "Be as specific here as in the section above. Say what broke or annoyed you, and whether an update or a setting fixed it."
+msgstr ""
+
+#: patterns/post-review.php:44
+msgid "Who should buy it"
+msgstr ""
+
+#: patterns/post-review.php:48
+msgid "Describe the reader this suits in one sentence. Then name the reader who should skip it, and what they should buy instead."
+msgstr ""
+
+#: patterns/post-roundup.php
+msgctxt "Pattern title"
+msgid "Roundup post"
+msgstr ""
+
+#: patterns/post-roundup.php
+msgctxt "Pattern description"
+msgid "A starting structure for a best-of roundup: the answer up front, a comparison table, one section per pick with a button, and the questions buyers ask. Replace each placeholder paragraph as you write."
+msgstr ""
+
+#: patterns/post-roundup.php:18
+msgid "Open with the answer: the pick most readers should buy and the one reason why. Then say how many products you tested, for how long, and how you tested them."
+msgstr ""
+
+#: patterns/post-roundup.php:24
+msgid "1. Best overall: Product name"
+msgstr ""
+
+#: patterns/post-roundup.php:28
+msgid "Say why this one wins for most people, then the one thing that would make a reader choose something else."
+msgstr ""
+
+#: patterns/post-roundup.php:38
+msgid "2. Best on a budget: Product name"
+msgstr ""
+
+#: patterns/post-roundup.php:42
+msgid "Say what it gives up to cost less, and why that trade is fine for most readers."
+msgstr ""
+
+#: patterns/post-roundup.php:52
+msgid "3. Best for a specific need: Product name"
+msgstr ""
+
+#: patterns/post-roundup.php:56
+msgid "Put the need in the heading, then explain what this pick does that the other two cannot."
+msgstr ""
+
+#: patterns/posts-compact.php
+msgctxt "Pattern title"
+msgid "Compact post list"
+msgstr ""
+
+#: patterns/posts-compact.php
+msgctxt "Pattern description"
+msgid "A text-only list of recent posts, one row each, with the date in a narrow column before the title. For an archive where the titles do the work."
+msgstr ""
+
+#: patterns/posts-compact.php:18
+msgid "Everything, newest first"
+msgstr ""
+
+#: patterns/posts-compact.php:38
+#: patterns/posts-grid-four.php:34
+#: patterns/posts-grid.php:40
+#: patterns/posts-large-cards.php:40
+#: patterns/posts-list-thumbnails.php:46
+#: patterns/posts-timeline.php:40
+msgid "No posts yet. Publish one and it will show up here."
+msgstr ""
+
+#: patterns/posts-cover-grid.php
+msgctxt "Pattern title"
+msgid "Post cards over images"
+msgstr ""
+
+#: patterns/posts-cover-grid.php
+msgctxt "Pattern description"
+msgid "Three recent posts as cards set over their own featured images, with the title and category at the bottom. For posts that have strong photos."
+msgstr ""
+
+#: patterns/posts-cover-grid.php:18
+msgid "Recent stories"
+msgstr ""
+
+#: patterns/posts-cover-grid.php:32
+msgid "No posts yet. Publish a few with featured images and they will show up here."
+msgstr ""
+
+#: patterns/posts-grid-four.php
+msgctxt "Pattern title"
+msgid "Four-column post grid"
+msgstr ""
+
+#: patterns/posts-grid-four.php
+msgctxt "Pattern description"
+msgid "Eight recent posts in a grid of square images, titles, and dates. Four across on wide screens, reflowing to fewer as the space narrows."
+msgstr ""
+
+#: patterns/posts-grid-four.php:18
+msgid "More to read"
+msgstr ""
+
+#: patterns/posts-grid.php
+msgctxt "Pattern title"
+msgid "Post grid"
+msgstr ""
+
+#: patterns/posts-grid.php
+msgctxt "Pattern description"
+msgid "Recent posts as cards with a featured image, category, title, and excerpt. The grid reflows from three columns to one as the space narrows."
+msgstr ""
+
+#: patterns/posts-grid.php:18
+#: patterns/sidebar-default.php:18
+#: patterns/sidebar-latest.php:17
+msgid "Latest"
+msgstr ""
+
+#: patterns/posts-large-cards.php
+msgctxt "Pattern title"
+msgid "Large post cards"
+msgstr ""
+
+#: patterns/posts-large-cards.php
+msgctxt "Pattern description"
+msgid "Four recent posts as large cards with an image, title, excerpt, category, and date. Two across on wide screens and one on small ones."
+msgstr ""
+
+#: patterns/posts-large-cards.php:18
+msgid "Latest writing"
+msgstr ""
+
+#: patterns/posts-list-thumbnails.php
+msgctxt "Pattern title"
+msgid "Post list with thumbnails"
+msgstr ""
+
+#: patterns/posts-list-thumbnails.php
+msgctxt "Pattern description"
+msgid "Recent posts as rows, each with its featured image beside the title, excerpt, category, and date. The rows are split by thin rules and stack on small screens."
+msgstr ""
+
+#: patterns/posts-list-thumbnails.php:18
+msgid "Recently published"
+msgstr ""
+
+#: patterns/posts-magazine.php
+msgctxt "Pattern title"
+msgid "Magazine grid"
+msgstr ""
+
+#: patterns/posts-magazine.php
+msgctxt "Pattern description"
+msgid "The newest post as a large lead beside a two-by-two grid of the four before it. For a front page with a clear top story."
+msgstr ""
+
+#: patterns/posts-magazine.php:18
+msgid "Latest stories"
+msgstr ""
+
+#: patterns/posts-magazine.php:36
+msgid "No posts yet. The newest one will lead this section once it is published."
+msgstr ""
+
+#: patterns/posts-magazine.php:56
+msgid "The four posts before the newest one will fill this grid as you publish them."
+msgstr ""
+
+#: patterns/posts-sticky.php
+msgctxt "Pattern title"
+msgid "Pinned posts"
+msgstr ""
+
+#: patterns/posts-sticky.php
+msgctxt "Pattern description"
+msgid "Up to three sticky posts as cards, for the pieces a new reader should see first. Mark a post as sticky in the editor to add it here."
+msgstr ""
+
+#: patterns/posts-sticky.php:18
+msgid "Start with these"
+msgstr ""
+
+#: patterns/posts-sticky.php:34
+msgid "Nothing is pinned yet. Open a post, mark it as sticky in the post settings, and it will show up here."
+msgstr ""
+
+#: patterns/posts-timeline.php
+msgctxt "Pattern title"
+msgid "Posts by date"
+msgstr ""
+
+#: patterns/posts-timeline.php
+msgctxt "Pattern description"
+msgid "Recent posts listed with the month and year in a narrow serif column and the title and excerpt beside it. For a journal or a running log."
+msgstr ""
+
+#: patterns/posts-timeline.php:18
+msgid "Recent entries"
+msgstr ""
+
+#: patterns/pricing-three.php
+msgctxt "Pattern title"
+msgid "Pricing, three plans"
+msgstr ""
+
+#: patterns/pricing-three.php
+msgctxt "Pattern description"
+msgid "Three plans in a row, with the middle one on a dark card so it reads as the default choice. Keep the lists the same length so the buttons line up."
+msgstr ""
+
+#: patterns/pricing-three.php:17
+msgid "Plans for readers and teams"
+msgstr ""
+
+#: patterns/pricing-three.php:21
+msgid "Every plan includes the full archive and no display ads. Studio adds seats and invoices for teams that expense it."
+msgstr ""
+
+#: patterns/pricing-three.php:27
+#: patterns/pricing-two.php:27
+msgid "Reader"
+msgstr ""
+
+#: patterns/pricing-three.php:32
+#: patterns/pricing-two.php:32
+msgid "$5"
+msgstr ""
+
+#: patterns/pricing-three.php:36
+#: patterns/pricing-two.php:36
+msgid "per month, or $50 a year"
+msgstr ""
+
+#: patterns/pricing-three.php:42
+#: patterns/pricing-two.php:42
+msgid "Every review, in full"
+msgstr ""
+
+#: patterns/pricing-three.php:46
+#: patterns/pricing-two.php:46
+msgid "The Sunday newsletter"
+msgstr ""
+
+#: patterns/pricing-three.php:50
+#: patterns/pricing-two.php:50
+msgid "Comments on every post"
+msgstr ""
+
+#: patterns/pricing-three.php:54
+#: patterns/pricing-two.php:54
+msgid "The full archive back to 2014"
+msgstr ""
+
+#: patterns/pricing-three.php:60
+#: patterns/pricing-two.php:60
+msgid "Start the Reader plan"
+msgstr ""
+
+#: patterns/pricing-three.php:67
+#: patterns/pricing-two.php:67
+msgid "Supporter"
+msgstr ""
+
+#: patterns/pricing-three.php:72
+#: patterns/pricing-two.php:72
+msgid "$12"
+msgstr ""
+
+#: patterns/pricing-three.php:76
+#: patterns/pricing-two.php:76
+msgid "per month, or $120 a year"
+msgstr ""
+
+#: patterns/pricing-three.php:82
+#: patterns/pricing-two.php:82
+msgid "Everything in Reader"
+msgstr ""
+
+#: patterns/pricing-three.php:86
+#: patterns/pricing-two.php:86
+msgid "The monthly long test, a week early"
+msgstr ""
+
+#: patterns/pricing-three.php:90
+#: patterns/pricing-two.php:90
+msgid "Raw test notes and spreadsheets"
+msgstr ""
+
+#: patterns/pricing-three.php:94
+#: patterns/pricing-two.php:94
+msgid "A vote on what gets tested next"
+msgstr ""
+
+#: patterns/pricing-three.php:100
+#: patterns/pricing-two.php:100
+msgid "Start the Supporter plan"
+msgstr ""
+
+#: patterns/pricing-three.php:107
+msgid "Studio"
+msgstr ""
+
+#: patterns/pricing-three.php:112
+msgid "$40"
+msgstr ""
+
+#: patterns/pricing-three.php:116
+msgid "per month, or $400 a year"
+msgstr ""
+
+#: patterns/pricing-three.php:122
+msgid "Everything in Supporter"
+msgstr ""
+
+#: patterns/pricing-three.php:126
+msgid "Three seats for your team"
+msgstr ""
+
+#: patterns/pricing-three.php:130
+msgid "Invoices with your company details"
+msgstr ""
+
+#: patterns/pricing-three.php:134
+msgid "Charts cleared for your own reports"
+msgstr ""
+
+#: patterns/pricing-three.php:140
+msgid "Start the Studio plan"
+msgstr ""
+
+#: patterns/pricing-two.php
+msgctxt "Pattern title"
+msgid "Pricing, two plans"
+msgstr ""
+
+#: patterns/pricing-two.php
+msgctxt "Pattern description"
+msgid "Two paid plans side by side, each with a monthly price, what it includes, and one button. Keep both lists the same length so the buttons line up."
+msgstr ""
+
+#: patterns/pricing-two.php:17
+msgid "Two ways to read"
+msgstr ""
+
+#: patterns/pricing-two.php:21
+msgid "Both plans keep the site free of display ads. Switch or cancel from your account page at any time."
+msgstr ""
+
+#: patterns/related-posts.php
+msgctxt "Pattern title"
+msgid "Keep reading"
+msgstr ""
+
+#: patterns/related-posts.php
+msgctxt "Pattern description"
+msgid "Three more posts for the end of an article. Set the query to the current category if you want it to stay on topic."
+msgstr ""
+
+#: patterns/related-posts.php:18
+msgid "Keep reading"
+msgstr ""
+
+#: patterns/related-posts.php:34
+msgid "More posts will appear here as you publish them."
+msgstr ""
+
+#: patterns/review-alternatives.php
+msgctxt "Pattern title"
+msgid "Alternatives worth a look"
+msgstr ""
+
+#: patterns/review-alternatives.php
+msgctxt "Pattern description"
+msgid "Three cards for readers the main pick does not suit. Each one says when to choose it instead and links to its review."
+msgstr ""
+
+#: patterns/review-alternatives.php:17
+msgid "Alternatives worth a look"
+msgstr ""
+
+#: patterns/review-alternatives.php:23
+#: patterns/review-top-picks.php:21
+msgid "Harbor 75"
+msgstr ""
+
+#: patterns/review-alternatives.php:27
+msgid "Choose it if you want to spend under $60 and can live with louder keys."
+msgstr ""
+
+#: patterns/review-alternatives.php:31
+#: patterns/review-top-picks.php:21
+msgid "Read the Harbor 75 review"
+msgstr ""
+
+#: patterns/review-alternatives.php:37
+#: patterns/review-top-picks.php:21
+msgid "Tessel Split"
+msgstr ""
+
+#: patterns/review-alternatives.php:41
+msgid "Choose it if long sessions leave your wrists sore and you can spare a week to relearn."
+msgstr ""
+
+#: patterns/review-alternatives.php:45
+#: patterns/review-top-picks.php:21
+msgid "Read the Tessel Split review"
+msgstr ""
+
+#: patterns/review-alternatives.php:51
+msgid "Lumen Pro"
+msgstr ""
+
+#: patterns/review-alternatives.php:55
+msgid "Choose it if you need a numpad and would rather never charge a keyboard again."
+msgstr ""
+
+#: patterns/review-alternatives.php:59
+msgid "Read the Lumen Pro review"
+msgstr ""
+
+#: patterns/review-at-a-glance.php
+msgctxt "Pattern title"
+msgid "Review at a glance"
+msgstr ""
+
+#: patterns/review-at-a-glance.php
+msgctxt "Pattern description"
+msgid "The four facts a reader wants before scrolling: who it is for, what it costs, how long it was tested, and where to buy it."
+msgstr ""
+
+#: patterns/review-at-a-glance.php:17
+msgid "At a glance"
+msgstr ""
+
+#: patterns/review-at-a-glance.php:21
+#: patterns/review-comparison.php:21
+#: patterns/review-top-picks.php:21
+msgid "Best for"
+msgstr ""
+
+#: patterns/review-at-a-glance.php:21
+msgid "Long writing sessions in a shared room"
+msgstr ""
+
+#: patterns/review-at-a-glance.php:21
+msgid "Price"
+msgstr ""
+
+#: patterns/review-at-a-glance.php:21
+msgid "$99 at the time of testing"
+msgstr ""
+
+#: patterns/review-at-a-glance.php:21
+msgid "Tested for"
+msgstr ""
+
+#: patterns/review-at-a-glance.php:21
+msgid "Six weeks as my only keyboard"
+msgstr ""
+
+#: patterns/review-at-a-glance.php:21
+msgid "Where to buy"
+msgstr ""
+
+#: patterns/review-at-a-glance.php:21
+msgid "The maker and most large retailers"
+msgstr ""
+
+#: patterns/review-at-a-glance.php:21
+msgid "Price checked on the day of publishing. It has dropped to $89 twice this year."
+msgstr ""
+
+#: patterns/review-best-for.php
+msgctxt "Pattern title"
+msgid "Best for cards"
+msgstr ""
+
+#: patterns/review-best-for.php
+msgctxt "Pattern description"
+msgid "Three picks, each answering one reader's situation rather than crowning a single winner. Name the person each card is for."
+msgstr ""
+
+#: patterns/review-best-for.php:17
+msgid "Which one is for you"
+msgstr ""
+
+#: patterns/review-best-for.php:23
+msgid "Best overall"
+msgstr ""
+
+#: patterns/review-best-for.php:27
+msgid "The one to buy"
+msgstr ""
+
+#: patterns/review-best-for.php:31
+msgid "For someone who will use this every working day and wants to stop thinking about it."
+msgstr ""
+
+#: patterns/review-best-for.php:41
+msgid "Best on a budget"
+msgstr ""
+
+#: patterns/review-best-for.php:45
+msgid "The cheaper pick"
+msgstr ""
+
+#: patterns/review-best-for.php:49
+msgid "For a first purchase, where the money saved matters more than the last ten percent of quality."
+msgstr ""
+
+#: patterns/review-best-for.php:59
+msgid "Best for one job"
+msgstr ""
+
+#: patterns/review-best-for.php:63
+msgid "The specialist"
+msgstr ""
+
+#: patterns/review-best-for.php:67
+msgid "Wrong for most people, and the right answer for the one situation the others handle badly."
+msgstr ""
+
+#: patterns/review-buyers-checklist.php
+msgctxt "Pattern title"
+msgid "Buyer's checklist"
+msgstr ""
+
+#: patterns/review-buyers-checklist.php
+msgctxt "Pattern description"
+msgid "Five checks to run before buying. Works at the end of a buying guide or just before the price link in a review."
+msgstr ""
+
+#: patterns/review-buyers-checklist.php:17
+msgid "Before you buy"
+msgstr ""
+
+#: patterns/review-buyers-checklist.php:22
+msgid "Check the layout: a 75 percent board drops the numpad"
+msgstr ""
+
+#: patterns/review-buyers-checklist.php:26
+msgid "Confirm it pairs with every computer you use, not only one"
+msgstr ""
+
+#: patterns/review-buyers-checklist.php:30
+msgid "Find the return window and put the last day in your calendar"
+msgstr ""
+
+#: patterns/review-buyers-checklist.php:34
+msgid "Look at the price history, since many sale prices are the usual price"
+msgstr ""
+
+#: patterns/review-buyers-checklist.php:38
+msgid "Try the switch type in a shop or with a tester kit first"
+msgstr ""
+
+#: patterns/review-comparison.php
+msgctxt "Pattern title"
+msgid "Comparison table"
+msgstr ""
+
+#: patterns/review-comparison.php
+msgctxt "Pattern description"
+msgid "Several products against the same handful of columns. End with a \"best for\" column so the table answers the question instead of only listing facts."
+msgstr ""
+
+#: patterns/review-comparison.php:17
+msgid "How it compares"
+msgstr ""
+
+#: patterns/review-comparison.php:21
+msgid "Product"
+msgstr ""
+
+#: patterns/review-comparison.php:21
+#: patterns/review-score.php:29
+msgid "Battery"
+msgstr ""
+
+#: patterns/review-comparison.php:21
+msgid "Noise"
+msgstr ""
+
+#: patterns/review-comparison.php:21
+#: patterns/review-score.php:29
+msgid "Score"
+msgstr ""
+
+#: patterns/review-comparison.php:21
+msgid "The one you reviewed"
+msgstr ""
+
+#: patterns/review-comparison.php:21
+#: patterns/review-spec-table.php:16
+msgid "11 days"
+msgstr ""
+
+#: patterns/review-comparison.php:21
+#: patterns/review-spec-table.php:16
+msgid "38 dB"
+msgstr ""
+
+#: patterns/review-comparison.php:21
+msgid "4.4"
+msgstr ""
+
+#: patterns/review-comparison.php:21
+msgid "Shared rooms"
+msgstr ""
+
+#: patterns/review-comparison.php:21
+msgid "The cheaper alternative"
+msgstr ""
+
+#: patterns/review-comparison.php:21
+msgid "6 days"
+msgstr ""
+
+#: patterns/review-comparison.php:21
+msgid "46 dB"
+msgstr ""
+
+#: patterns/review-comparison.php:21
+msgid "4.0"
+msgstr ""
+
+#: patterns/review-comparison.php:21
+msgid "A first purchase"
+msgstr ""
+
+#: patterns/review-comparison.php:21
+msgid "The one people expect you to pick"
+msgstr ""
+
+#: patterns/review-comparison.php:21
+msgid "Wired"
+msgstr ""
+
+#: patterns/review-comparison.php:21
+msgid "52 dB"
+msgstr ""
+
+#: patterns/review-comparison.php:21
+msgid "3.7"
+msgstr ""
+
+#: patterns/review-comparison.php:21
+msgid "Numbers work"
+msgstr ""
+
+#: patterns/review-comparison.php:21
+msgid "All three tested the same way, in the same room, over the same six weeks."
+msgstr ""
+
+#: patterns/review-deal-strip.php
+msgctxt "Pattern title"
+msgid "Deal strip"
+msgstr ""
+
+#: patterns/review-deal-strip.php
+msgctxt "Pattern description"
+msgid "One live offer. State the deal and the catch in the same breath, and give it an end date so a stale strip is obvious to you before it is obvious to a reader."
+msgstr ""
+
+#: patterns/review-deal-strip.php:17
+msgid "40 percent off the first year with code EXAMPLE40."
+msgstr ""
+
+#: patterns/review-deal-strip.php:21
+msgid "The catch: it applies to the annual plan only, and renewal is at full price. Ends 31 December."
+msgstr ""
+
+#: patterns/review-deal-strip.php:25
+msgid "Open the offer"
+msgstr ""
+
+#: patterns/review-disclosure.php
+msgctxt "Pattern title"
+msgid "Affiliate disclosure note"
+msgstr ""
+
+#: patterns/review-disclosure.php
+msgctxt "Pattern description"
+msgid "A plain disclosure note for pages with affiliate links. Put it near the top, before the first link."
+msgstr ""
+
+#: patterns/review-disclosure.php:17
+msgid "How this page earns money:"
+msgstr ""
+
+#: patterns/review-disclosure.php:17
+msgid "Some links here pay a commission when you buy through them, and the price is the same for you. No brand reads a review before it is published, and a commission has never moved a score."
+msgstr ""
+
+#: patterns/review-final-verdict.php
+msgctxt "Pattern title"
+msgid "Final verdict"
+msgstr ""
+
+#: patterns/review-final-verdict.php
+msgctxt "Pattern description"
+msgid "A wide dark box that closes a review with one clear call and two ways to act on it."
+msgstr ""
+
+#: patterns/review-final-verdict.php:21
+msgid "Buy the K3 if you write for hours in a room you share. Look elsewhere if you want a numpad or a louder click."
+msgstr ""
+
+#: patterns/review-final-verdict.php:30
+msgid "See the alternatives"
+msgstr ""
+
+#: patterns/review-how-we-test.php
+msgctxt "Pattern title"
+msgid "How it was tested"
+msgstr ""
+
+#: patterns/review-how-we-test.php
+msgctxt "Pattern description"
+msgid "The conditions behind the numbers, so a reader can judge how far to trust them. Name the gear, the time, and who paid."
+msgstr ""
+
+#: patterns/review-how-we-test.php:17
+msgid "How it was tested"
+msgstr ""
+
+#: patterns/review-how-we-test.php:21
+msgid "The K3 was my only keyboard for six weeks. I bought it at retail for $99, and every number on this page comes from the conditions below."
+msgstr ""
+
+#: patterns/review-how-we-test.php:26
+msgid "Six weeks as the only keyboard on the desk"
+msgstr ""
+
+#: patterns/review-how-we-test.php:30
+msgid "Bought at retail, not sent by the maker"
+msgstr ""
+
+#: patterns/review-how-we-test.php:34
+msgid "Battery timed from full to cutoff with the backlight off"
+msgstr ""
+
+#: patterns/review-how-we-test.php:38
+msgid "Noise measured at 30 cm with the same phone in the same room"
+msgstr ""
+
+#: patterns/review-how-we-test.php:42
+msgid "Typed side by side with the two boards it would replace"
+msgstr ""
+
+#: patterns/review-pricing-plans.php
+msgctxt "Pattern title"
+msgid "Plan comparison"
+msgstr ""
+
+#: patterns/review-pricing-plans.php
+msgctxt "Pattern description"
+msgid "Free, Pro, and Team plans side by side across the features that decide which one to buy. Put the prices and the date you checked them in the caption."
+msgstr ""
+
+#: patterns/review-pricing-plans.php:17
+msgid "How the plans compare"
+msgstr ""
+
+#: patterns/review-pricing-plans.php:21
+msgid "Feature"
+msgstr ""
+
+#: patterns/review-pricing-plans.php:21
+msgid "Free"
+msgstr ""
+
+#: patterns/review-pricing-plans.php:21
+msgid "Pro"
+msgstr ""
+
+#: patterns/review-pricing-plans.php:21
+msgid "Team"
+msgstr ""
+
+#: patterns/review-pricing-plans.php:21
+msgid "Seats"
+msgstr ""
+
+#: patterns/review-pricing-plans.php:21
+msgid "1 seat"
+msgstr ""
+
+#: patterns/review-pricing-plans.php:21
+msgid "5 seats"
+msgstr ""
+
+#: patterns/review-pricing-plans.php:21
+msgid "Custom domain"
+msgstr ""
+
+#: patterns/review-pricing-plans.php:21
+msgid "No"
+msgstr ""
+
+#: patterns/review-pricing-plans.php:21
+msgid "Yes"
+msgstr ""
+
+#: patterns/review-pricing-plans.php:21
+msgid "Paid subscriptions"
+msgstr ""
+
+#: patterns/review-pricing-plans.php:21
+msgid "Subscriber export"
+msgstr ""
+
+#: patterns/review-pricing-plans.php:21
+msgid "Shared drafts"
+msgstr ""
+
+#: patterns/review-pricing-plans.php:21
+msgid "Pro is $12 a month and Team is $40 a month, both billed yearly. Checked against the pricing page on the day this was published."
+msgstr ""
+
+#: patterns/review-product-cta.php
+msgctxt "Pattern title"
+msgid "Product call to action"
+msgstr ""
+
+#: patterns/review-product-cta.php
+msgctxt "Pattern description"
+msgid "The buy box for one product. Point the button at a managed short link rather than a raw affiliate URL, and never quote a price you will not keep updated."
+msgstr ""
+
+#: patterns/review-product-cta.php:19
+msgid "Product name"
+msgstr ""
+
+#: patterns/review-product-cta.php:23
+msgid "One sentence on who should buy it, in the words you would use to a friend."
+msgstr ""
+
+#: patterns/review-pros-cons.php
+msgctxt "Pattern title"
+msgid "Pros and cons"
+msgstr ""
+
+#: patterns/review-pros-cons.php
+msgctxt "Pattern description"
+msgid "Two lists side by side. Keep the cons list honest and roughly as long as the pros; a review with one con reads like an advert."
+msgstr ""
+
+#: patterns/review-pros-cons.php:23
+msgid "The one thing it does better than anything else at this price"
+msgstr ""
+
+#: patterns/review-pros-cons.php:27
+msgid "A number you measured yourself, with the conditions you measured it under"
+msgstr ""
+
+#: patterns/review-pros-cons.php:31
+msgid "Something that only shows up after a few weeks of daily use"
+msgstr ""
+
+#: patterns/review-pros-cons.php:43
+msgid "The limitation that would send a specific person to a different product"
+msgstr ""
+
+#: patterns/review-pros-cons.php:47
+msgid "The thing the marketing page does not mention"
+msgstr ""
+
+#: patterns/review-pros-cons.php:51
+msgid "What you gave up to get the item in the left column"
+msgstr ""
+
+#: patterns/review-roundup-item.php
+msgctxt "Pattern title"
+msgid "Roundup pick"
+msgstr ""
+
+#: patterns/review-roundup-item.php
+msgctxt "Pattern description"
+msgid "One entry in a best-of list. The number lives in the heading, followed by an image, the verdict, the trade-offs, and a price link."
+msgstr ""
+
+#: patterns/review-roundup-item.php:17
+msgid "1. The Keychron K3"
+msgstr ""
+
+#: patterns/review-roundup-item.php:25
+msgid "The best keyboard here for most people. It is quiet enough for a shared room, lasts 11 days on a charge, and costs $99."
+msgstr ""
+
+#: patterns/review-roundup-item.php:36
+msgid "Quiet keys, 38 dB at 30 cm"
+msgstr ""
+
+#: patterns/review-roundup-item.php:40
+msgid "Eleven days on a charge"
+msgstr ""
+
+#: patterns/review-roundup-item.php:44
+msgid "One switch for Mac and Windows"
+msgstr ""
+
+#: patterns/review-roundup-item.php:56
+msgid "No numpad"
+msgstr ""
+
+#: patterns/review-roundup-item.php:60
+msgid "Keycaps start to shine after a month"
+msgstr ""
+
+#: patterns/review-roundup-item.php:64
+#: patterns/review-verdict.php:56
+msgid "The companion app needs an account"
+msgstr ""
+
+#: patterns/review-score.php
+msgctxt "Pattern title"
+msgid "Review score"
+msgstr ""
+
+#: patterns/review-score.php
+msgctxt "Pattern description"
+msgid "The score box for a single-product review. One overall number, one sentence on what it means, and the sub-scores it was built from."
+msgstr ""
+
+#: patterns/review-score.php:17
+msgid "Our score"
+msgstr ""
+
+#: patterns/review-score.php:21
+msgid "8.6 out of 10"
+msgstr ""
+
+#: patterns/review-score.php:25
+msgid "The best keyboard I have tested for long sessions in a shared room, held back by the missing numpad."
+msgstr ""
+
+#: patterns/review-score.php:29
+msgid "Category"
+msgstr ""
+
+#: patterns/review-score.php:29
+msgid "Build"
+msgstr ""
+
+#: patterns/review-score.php:29
+msgid "9.0"
+msgstr ""
+
+#: patterns/review-score.php:29
+msgid "Typing feel"
+msgstr ""
+
+#: patterns/review-score.php:29
+msgid "8.8"
+msgstr ""
+
+#: patterns/review-score.php:29
+msgid "8.4"
+msgstr ""
+
+#: patterns/review-score.php:29
+msgid "Value"
+msgstr ""
+
+#: patterns/review-score.php:29
+msgid "8.2"
+msgstr ""
+
+#: patterns/review-score.php:29
+msgid "Each sub-score is out of 10. The overall score is their plain average, with no hidden weighting."
+msgstr ""
+
+#: patterns/review-spec-table.php
+msgctxt "Pattern title"
+msgid "Spec table"
+msgstr ""
+
+#: patterns/review-spec-table.php
+msgctxt "Pattern description"
+msgid "The measured facts about one product, in a table a reader can scan in five seconds. Say how you measured in the caption."
+msgstr ""
+
+#: patterns/review-spec-table.php:16
+msgid "Spec"
+msgstr ""
+
+#: patterns/review-spec-table.php:16
+msgid "Measured"
+msgstr ""
+
+#: patterns/review-spec-table.php:16
+msgid "Claimed"
+msgstr ""
+
+#: patterns/review-spec-table.php:16
+msgid "Battery, daily use"
+msgstr ""
+
+#: patterns/review-spec-table.php:16
+msgid "14 days"
+msgstr ""
+
+#: patterns/review-spec-table.php:16
+msgid "Noise at 30 cm"
+msgstr ""
+
+#: patterns/review-spec-table.php:16
+msgid "Not stated"
+msgstr ""
+
+#: patterns/review-spec-table.php:16
+msgid "Weight"
+msgstr ""
+
+#: patterns/review-spec-table.php:16
+msgid "842 g"
+msgstr ""
+
+#: patterns/review-spec-table.php:16
+msgid "840 g"
+msgstr ""
+
+#: patterns/review-spec-table.php:16
+msgid "Warranty"
+msgstr ""
+
+#: patterns/review-spec-table.php:16
+msgid "2 years"
+msgstr ""
+
+#: patterns/review-spec-table.php:16
+msgid "Measured over six weeks on one unit bought at retail. Noise was taken at 30 cm with the same phone in the same room."
+msgstr ""
+
+#: patterns/review-top-picks.php
+msgctxt "Pattern title"
+msgid "Top picks at a glance"
+msgstr ""
+
+#: patterns/review-top-picks.php
+msgctxt "Pattern description"
+msgid "A short table near the top of a roundup that answers the question before the reader scrolls. Each row links to its full review."
+msgstr ""
+
+#: patterns/review-top-picks.php:17
+msgid "Our top picks"
+msgstr ""
+
+#: patterns/review-top-picks.php:21
+msgid "Pick"
+msgstr ""
+
+#: patterns/review-top-picks.php:21
+msgid "Why"
+msgstr ""
+
+#: patterns/review-top-picks.php:21
+msgid "Full review"
+msgstr ""
+
+#: patterns/review-top-picks.php:21
+msgid "Keychron K3"
+msgstr ""
+
+#: patterns/review-top-picks.php:21
+msgid "Most people"
+msgstr ""
+
+#: patterns/review-top-picks.php:21
+msgid "Quiet keys and 11 days on a charge"
+msgstr ""
+
+#: patterns/review-top-picks.php:21
+msgid "Read the K3 review"
+msgstr ""
+
+#: patterns/review-top-picks.php:21
+msgid "A tight budget"
+msgstr ""
+
+#: patterns/review-top-picks.php:21
+msgid "Costs $59 and types better than it should"
+msgstr ""
+
+#: patterns/review-top-picks.php:21
+msgid "Sore wrists"
+msgstr ""
+
+#: patterns/review-top-picks.php:21
+msgid "Two halves you can set at shoulder width"
+msgstr ""
+
+#: patterns/review-top-picks.php:21
+msgid "Each pick was my main keyboard for at least two weeks. Prices checked on the day of publishing."
+msgstr ""
+
+#: patterns/review-verdict.php
+msgctxt "Pattern title"
+msgid "Review verdict"
+msgstr ""
+
+#: patterns/review-verdict.php
+msgctxt "Pattern description"
+msgid "The verdict box that opens or closes a review. One clear call, what works, what does not, and a link out."
+msgstr ""
+
+#: patterns/review-verdict.php:17
+msgid "Verdict"
+msgstr ""
+
+#: patterns/review-verdict.php:21
+msgid "Buy it if you draft for hours and share a room. Skip it if you want a numpad."
+msgstr ""
+
+#: patterns/review-verdict.php:32
+msgid "The quietest switches I have typed on"
+msgstr ""
+
+#: patterns/review-verdict.php:36
+#: patterns/tabs-details.php:35
+msgid "Eleven days of battery in daily use"
+msgstr ""
+
+#: patterns/review-verdict.php:40
+msgid "Mac and Windows layouts on one switch"
+msgstr ""
+
+#: patterns/review-verdict.php:52
+msgid "No numpad, and no plan for one"
+msgstr ""
+
+#: patterns/services-three.php
+msgctxt "Pattern title"
+msgid "Services"
+msgstr ""
+
+#: patterns/services-three.php
+msgctxt "Pattern description"
+msgid "Three services in outlined boxes, each with a short scope and a link. Name the scope and the timeline, not the benefit."
+msgstr ""
+
+#: patterns/services-three.php:17
+msgid "What I do for other writers"
+msgstr ""
+
+#: patterns/services-three.php:21
+msgid "Three services with a fixed scope, each with a price you know before we start."
+msgstr ""
+
+#: patterns/services-three.php:27
+msgid "Manuscript editing"
+msgstr ""
+
+#: patterns/services-three.php:31
+msgid "Two full passes on up to 80,000 words, with notes you can act on. Four weeks from start to finish."
+msgstr ""
+
+#: patterns/services-three.php:35
+msgid "See how editing works"
+msgstr ""
+
+#: patterns/services-three.php:41
+msgid "Review audits"
+msgstr ""
+
+#: patterns/services-three.php:45
+msgid "I read your last ten reviews and mark every claim that needs a source, a number, or a limit."
+msgstr ""
+
+#: patterns/services-three.php:49
+msgid "Book a review audit"
+msgstr ""
+
+#: patterns/services-three.php:55
+msgid "Newsletter setup"
+msgstr ""
+
+#: patterns/services-three.php:59
+msgid "A working newsletter in one week: platform, template, welcome email, and a plan for the first eight issues."
+msgstr ""
+
+#: patterns/services-three.php:63
+msgid "Plan your newsletter"
+msgstr ""
+
+#: patterns/sidebar-about.php
+msgctxt "Pattern title"
+msgid "Sidebar about card"
+msgstr ""
+
+#: patterns/sidebar-about.php
+msgctxt "Pattern description"
+msgid "A small photo, a line about who runs the site, and a link to the full about page."
+msgstr ""
+
+#: patterns/sidebar-about.php:21
+msgid "About this site"
+msgstr ""
+
+#: patterns/sidebar-about.php:25
+msgid "One person, one desk, and a rule that nothing gets reviewed before a month of daily use."
+msgstr ""
+
+#: patterns/sidebar-about.php:29
+msgid "Read how the site works"
+msgstr ""
+
+#: patterns/sidebar-categories.php
+msgctxt "Pattern title"
+msgid "Sidebar topics"
+msgstr ""
+
+#: patterns/sidebar-categories.php
+msgctxt "Pattern description"
+msgid "Every category that has posts, with a count beside each one. Built on the Terms Query block, so it stays current on its own."
+msgstr ""
+
+#: patterns/sidebar-default.php
+msgctxt "Pattern title"
+msgid "Sidebar, default"
+msgstr ""
+
+#: patterns/sidebar-default.php
+msgctxt "Pattern description"
+msgid "The five newest posts and the topic list. The sidebar the post-with-sidebar and page-with-sidebar templates ship with."
+msgstr ""
+
+#: patterns/sidebar-latest.php
+msgctxt "Pattern title"
+msgid "Sidebar latest posts"
+msgstr ""
+
+#: patterns/sidebar-latest.php
+msgctxt "Pattern description"
+msgid "The four most recent posts as linked titles with their dates."
+msgstr ""
+
+#: patterns/sidebar-latest.php:31
+msgid "Nothing published yet. New posts will show up here."
+msgstr ""
+
+#: patterns/sidebar-newsletter.php
+msgctxt "Pattern title"
+msgid "Sidebar signup"
+msgstr ""
+
+#: patterns/sidebar-newsletter.php
+msgctxt "Pattern description"
+msgid "A tinted signup box for the sidebar with one line on what readers get and a button."
+msgstr ""
+
+#: patterns/sidebar-newsletter.php:17
+msgid "Get the Sunday email"
+msgstr ""
+
+#: patterns/sidebar-newsletter.php:21
+msgid "One email a week with every new review and one thing I stopped using."
+msgstr ""
+
+#: patterns/sidebar-search.php
+msgctxt "Pattern title"
+msgid "Sidebar search"
+msgstr ""
+
+#: patterns/sidebar-search.php
+msgctxt "Pattern description"
+msgid "A search field under a visible heading, with the field label kept for screen readers. Sized for a sidebar."
+msgstr ""
+
+#: patterns/sidebar-sponsor.php
+msgctxt "Pattern title"
+msgid "Sidebar sponsor slot"
+msgstr ""
+
+#: patterns/sidebar-sponsor.php
+msgctxt "Pattern description"
+msgid "An outlined slot for a single sponsor. It says the spot is open until someone books it, then you swap in their copy."
+msgstr ""
+
+#: patterns/sidebar-sponsor.php:17
+msgid "This spot is open"
+msgstr ""
+
+#: patterns/sidebar-sponsor.php:21
+msgid "One sponsor a month, shown beside every article. Rates start at $400."
+msgstr ""
+
+#: patterns/sidebar-sponsor.php:25
+msgid "Advertise here"
+msgstr ""
+
+#: patterns/social-follow.php
+msgctxt "Pattern title"
+msgid "Follow along"
+msgstr ""
+
+#: patterns/social-follow.php
+msgctxt "Pattern description"
+msgid "A centered heading, one line on what people will get, and links to four social profiles."
+msgstr ""
+
+#: patterns/social-follow.php:17
+msgid "Follow along"
+msgstr ""
+
+#: patterns/social-follow.php:21
+msgid "New reviews go out here the morning they publish. Nothing automated, nothing reposted."
+msgstr ""
+
+#: patterns/statement.php
+msgctxt "Pattern title"
+msgid "Statement"
+msgstr ""
+
+#: patterns/statement.php
+msgctxt "Pattern description"
+msgid "One sentence set very large with a short attribution under it. Use it to state a rule or a stance between longer sections."
+msgstr ""
+
+#: patterns/statement.php:17
+msgid "If a product is not worth a month of my time, it is not worth ten minutes of yours."
+msgstr ""
+
+#: patterns/statement.php:21
+msgid "The first rule in the house style guide"
+msgstr ""
+
+#: patterns/stats-row.php
+msgctxt "Pattern title"
+msgid "Numbers row"
+msgstr ""
+
+#: patterns/stats-row.php
+msgctxt "Pattern description"
+msgid "Three figures with a label under each. Use numbers you can point at a source for, and say what period they cover."
+msgstr ""
+
+#: patterns/stats-row.php:19
+msgid "18"
+msgstr ""
+
+#: patterns/stats-row.php:23
+msgid "Years publishing on the web"
+msgstr ""
+
+#: patterns/stats-row.php:29
+msgid "6"
+msgstr ""
+
+#: patterns/stats-row.php:33
+msgid "Weeks minimum before anything gets reviewed"
+msgstr ""
+
+#: patterns/stats-row.php:39
+msgid "0"
+msgstr ""
+
+#: patterns/stats-row.php:43
+msgid "Products sent to me for free"
+msgstr ""
+
+#: patterns/tabs-details.php
+msgctxt "Pattern title"
+msgid "Tabbed details"
+msgstr ""
+
+#: patterns/tabs-details.php
+msgctxt "Pattern description"
+msgid "Overview, specs, and pricing behind three tabs on the core Tabs block. Keyboard and screen reader behaviour comes from core, so the theme adds no script."
+msgstr ""
+
+#: patterns/tabs-details.php:17
+msgid "The details"
+msgstr ""
+
+#: patterns/tabs-details.php:22
+#: patterns/tabs-details.php:26
+msgid "Overview"
+msgstr ""
+
+#: patterns/tabs-details.php:22
+#: patterns/tabs-details.php:32
+msgid "Specs"
+msgstr ""
+
+#: patterns/tabs-details.php:22
+#: patterns/tabs-details.php:48
+msgid "Pricing"
+msgstr ""
+
+#: patterns/tabs-details.php:28
+msgid "A low-profile wireless keyboard built for long drafting sessions. It pairs with three devices and switches between them with one key."
+msgstr ""
+
+#: patterns/tabs-details.php:39
+msgid "Bluetooth and a USB-C cable, both included"
+msgstr ""
+
+#: patterns/tabs-details.php:43
+msgid "842 grams, measured on a kitchen scale"
+msgstr ""
+
+#: patterns/tabs-details.php:50
+msgid "Around 99 dollars at full price. It drops by about a fifth twice a year, so there is rarely a reason to pay the full amount."
+msgstr ""
+
+#: patterns/team-grid.php
+msgctxt "Pattern title"
+msgid "Team"
+msgstr ""
+
+#: patterns/team-grid.php
+msgctxt "Pattern description"
+msgid "Four people with a portrait, a name, and one line about what they actually do. The grid drops to two columns and then one as space runs out."
+msgstr ""
+
+#: patterns/team-grid.php:17
+msgid "Who does the testing"
+msgstr ""
+
+#: patterns/team-grid.php:28
+msgid "Priya Raman"
+msgstr ""
+
+#: patterns/team-grid.php:32
+msgid "Editor, reads every draft twice"
+msgstr ""
+
+#: patterns/team-grid.php:44
+msgid "Daniel Osei"
+msgstr ""
+
+#: patterns/team-grid.php:48
+msgid "Tests keyboards, chairs, and desks"
+msgstr ""
+
+#: patterns/team-grid.php:60
+msgid "Clara Novak"
+msgstr ""
+
+#: patterns/team-grid.php:64
+msgid "Checks every number before it ships"
+msgstr ""
+
+#: patterns/team-grid.php:76
+msgid "Sam Whitfield"
+msgstr ""
+
+#: patterns/team-grid.php:80
+msgid "Writes the Sunday newsletter"
+msgstr ""
+
+#: patterns/testimonial-large.php
+msgctxt "Pattern title"
+msgid "Single testimonial"
+msgstr ""
+
+#: patterns/testimonial-large.php
+msgctxt "Pattern description"
+msgid "One reader quote, set large at reading width with room around it. Use it when a single quote says more than a row of short ones."
+msgstr ""
+
+#: patterns/testimonial-large.php:18
+msgid "Every other review told me what to buy. This one told me what would break first, and it did, in week five, exactly as written."
+msgstr ""
+
+#: patterns/testimonial-large.php:19
+msgid "Rachel Moreno, reader since 2022"
+msgstr ""
+
+#: patterns/testimonials.php
+msgctxt "Pattern title"
+msgid "Reader quotes"
+msgstr ""
+
+#: patterns/testimonials.php
+msgctxt "Pattern description"
+msgid "Two short quotes side by side with attribution. Add a photo above each name if you have permission to use one."
+msgstr ""
+
+#: patterns/testimonials.php:17
+msgid "From readers"
+msgstr ""
+
+#: patterns/testimonials.php:24
+msgid "I bought two things this year because of a limits section, and returned neither. That is the whole review of the reviews."
+msgstr ""
+
+#: patterns/testimonials.php:25
+msgid "Sam Okafor, reader since 2021"
+msgstr ""
+
+#: patterns/testimonials.php:32
+msgid "The only newsletter I read on the day it lands."
+msgstr ""
+
+#: patterns/testimonials.php:33
+msgid "Jordan Lee, runs a two-person studio"
+msgstr ""
+
+#: patterns/timeline.php
+msgctxt "Pattern title"
+msgid "Timeline"
+msgstr ""
+
+#: patterns/timeline.php
+msgctxt "Pattern description"
+msgid "Four dated rows with a line or two each, for an about page or a project history. Years sit in a narrow column so the text stays easy to scan."
+msgstr ""
+
+#: patterns/timeline.php:17
+msgid "How the site got here"
+msgstr ""
+
+#: patterns/timeline.php:23
+msgid "2014"
+msgstr ""
+
+#: patterns/timeline.php:29
+msgid "Started as a weekend notebook on WordPress plugins. About forty readers, most of them friends."
+msgstr ""
+
+#: patterns/timeline.php:37
+msgid "2017"
+msgstr ""
+
+#: patterns/timeline.php:43
+msgid "Began buying every product at retail and publishing what did not work, not only what did."
+msgstr ""
+
+#: patterns/timeline.php:51
+msgid "2021"
+msgstr ""
+
+#: patterns/timeline.php:57
+msgid "Launched the Sunday newsletter. It passed 10,000 subscribers in its second year."
+msgstr ""
+
+#: patterns/timeline.php:65
+msgid "2025"
+msgstr ""
+
+#: patterns/timeline.php:71
+msgid "Dropped display ads for good. Readers now pay for the site directly, and that is the whole business."
+msgstr ""
+
+#: patterns/two-column-prose.php
+msgctxt "Pattern title"
+msgid "Section with a heading beside the text"
+msgstr ""
+
+#: patterns/two-column-prose.php
+msgctxt "Pattern description"
+msgid "The heading holds one column and the writing holds the other, so a long passage keeps its reading width instead of stretching across the page."
+msgstr ""
+
+#: patterns/two-column-prose.php:25
+msgid "Some links here earn a commission when you buy through them. That never changes a verdict, and the section on what does not work is never shortened for anyone."
+msgstr ""
+
+#: patterns/two-column-prose.php:29
+msgid "Products are bought at retail unless a review says otherwise, in which case it says so at the top rather than in a line at the bottom that nobody reads."
+msgstr ""
+
+#: theme.json
+msgctxt "Border radius size name"
+msgid "None"
+msgstr ""
+
+#: theme.json
+msgctxt "Border radius size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Border radius size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Border radius size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Border radius size name"
+msgid "Pill"
+msgstr ""
+
+#: theme.json
+#: styles/colors/harbor.json
+#: styles/colors/ink.json
+#: styles/colors/moss.json
+#: styles/colors/plum.json
+#: styles/colors/rose.json
+#: styles/espresso.json
+#: styles/graphite.json
+#: styles/midnight.json
+#: styles/paper.json
+#: styles/signal.json
+msgctxt "Color name"
+msgid "Base"
+msgstr ""
+
+#: theme.json
+#: styles/colors/harbor.json
+#: styles/colors/ink.json
+#: styles/colors/moss.json
+#: styles/colors/plum.json
+#: styles/colors/rose.json
+#: styles/espresso.json
+#: styles/graphite.json
+#: styles/midnight.json
+#: styles/paper.json
+#: styles/signal.json
+msgctxt "Color name"
+msgid "Base Two"
+msgstr ""
+
+#: theme.json
+#: styles/colors/harbor.json
+#: styles/colors/ink.json
+#: styles/colors/moss.json
+#: styles/colors/plum.json
+#: styles/colors/rose.json
+#: styles/espresso.json
+#: styles/graphite.json
+#: styles/midnight.json
+#: styles/paper.json
+#: styles/signal.json
+msgctxt "Color name"
+msgid "Contrast"
+msgstr ""
+
+#: theme.json
+#: styles/colors/harbor.json
+#: styles/colors/ink.json
+#: styles/colors/moss.json
+#: styles/colors/plum.json
+#: styles/colors/rose.json
+#: styles/espresso.json
+#: styles/graphite.json
+#: styles/midnight.json
+#: styles/paper.json
+#: styles/signal.json
+msgctxt "Color name"
+msgid "Contrast Two"
+msgstr ""
+
+#: theme.json
+#: styles/colors/harbor.json
+#: styles/colors/ink.json
+#: styles/colors/moss.json
+#: styles/colors/plum.json
+#: styles/colors/rose.json
+#: styles/espresso.json
+#: styles/graphite.json
+#: styles/midnight.json
+#: styles/paper.json
+#: styles/signal.json
+msgctxt "Color name"
+msgid "Contrast Three"
+msgstr ""
+
+#: theme.json
+#: styles/colors/harbor.json
+#: styles/colors/ink.json
+#: styles/colors/moss.json
+#: styles/colors/plum.json
+#: styles/colors/rose.json
+#: styles/espresso.json
+#: styles/graphite.json
+#: styles/midnight.json
+#: styles/paper.json
+#: styles/signal.json
+msgctxt "Color name"
+msgid "Primary"
+msgstr ""
+
+#: theme.json
+#: styles/colors/harbor.json
+#: styles/colors/ink.json
+#: styles/colors/moss.json
+#: styles/colors/plum.json
+#: styles/colors/rose.json
+#: styles/espresso.json
+#: styles/graphite.json
+#: styles/midnight.json
+#: styles/paper.json
+#: styles/signal.json
+msgctxt "Color name"
+msgid "Primary Tint"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Soft"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Lifted"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "1"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "2"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "3"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "4"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "5"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "6"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "7"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Valley Sans"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Hedvig Letters Serif"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Double Extra Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Triple Extra Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page, no title"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page with sidebar"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Wide page"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Landing page"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Blank canvas"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Post with sidebar"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Post with cover header"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Post with split header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header, centered"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header, minimal"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer, columns"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer, minimal"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Post meta"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Author box"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Related posts"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Sidebar"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Comments"
+msgstr ""
+
+#: styles/blocks/button-text.json
+msgctxt "Style variation name"
+msgid "Text link"
+msgstr ""
+
+#: styles/blocks/image-framed.json
+msgctxt "Style variation name"
+msgid "Framed"
+msgstr ""
+
+#: styles/blocks/list-checklist.json
+msgctxt "Style variation name"
+msgid "Checklist"
+msgstr ""
+
+#: styles/blocks/list-plain.json
+msgctxt "Style variation name"
+msgid "Plain"
+msgstr ""
+
+#: styles/blocks/paragraph-lead.json
+msgctxt "Style variation name"
+msgid "Lead"
+msgstr ""
+
+#: styles/blocks/post-terms-pill.json
+msgctxt "Style variation name"
+msgid "Pill"
+msgstr ""
+
+#: styles/colors/harbor.json
+msgctxt "Style variation name"
+msgid "Harbor"
+msgstr ""
+
+#: styles/colors/ink.json
+msgctxt "Style variation name"
+msgid "Ink"
+msgstr ""
+
+#: styles/colors/moss.json
+msgctxt "Style variation name"
+msgid "Moss"
+msgstr ""
+
+#: styles/colors/plum.json
+msgctxt "Style variation name"
+msgid "Plum"
+msgstr ""
+
+#: styles/colors/rose.json
+msgctxt "Style variation name"
+msgid "Rose"
+msgstr ""
+
+#: styles/espresso.json
+msgctxt "Style variation name"
+msgid "Espresso"
+msgstr ""
+
+#: styles/espresso.json
+msgctxt "Style variation description"
+msgid "A warm dark design, coffee brown with an apricot accent. Dark sections stay dark rather than flipping to white."
+msgstr ""
+
+#: styles/graphite.json
+msgctxt "Style variation name"
+msgid "Graphite"
+msgstr ""
+
+#: styles/graphite.json
+msgctxt "Style variation description"
+msgid "A cool dark design with a sky-blue accent. Dark sections stay dark rather than flipping to white."
+msgstr ""
+
+#: styles/midnight.json
+msgctxt "Style variation name"
+msgid "Midnight"
+msgstr ""
+
+#: styles/midnight.json
+msgctxt "Style variation description"
+msgid "The dark counterpart to Editorial. Near-black page, warm teal accent, and the same serif headlines. Section styles stay dark rather than flipping to white."
+msgstr ""
+
+#: styles/paper.json
+msgctxt "Style variation name"
+msgid "Paper"
+msgstr ""
+
+#: styles/paper.json
+msgctxt "Style variation description"
+msgid "Warm paper, terracotta accent, and serif reading text. For essays and text-first blogs."
+msgstr ""
+
+#: styles/sections/section-accent.json
+msgctxt "Style variation name"
+msgid "Accent"
+msgstr ""
+
+#: styles/sections/section-card.json
+msgctxt "Style variation name"
+msgid "Card"
+msgstr ""
+
+#: styles/sections/section-dark.json
+msgctxt "Style variation name"
+msgid "Dark"
+msgstr ""
+
+#: styles/sections/section-elevated.json
+msgctxt "Style variation name"
+msgid "Elevated"
+msgstr ""
+
+#: styles/sections/section-outlined.json
+msgctxt "Style variation name"
+msgid "Outlined"
+msgstr ""
+
+#: styles/sections/section-tinted.json
+msgctxt "Style variation name"
+msgid "Tinted"
+msgstr ""
+
+#: styles/signal.json
+msgctxt "Style variation name"
+msgid "Signal"
+msgstr ""
+
+#: styles/signal.json
+msgctxt "Style variation description"
+msgid "Cool neutrals, a blue accent, and sans-serif headlines with serif reserved for figures and quotes. For review sites and tool directories."
+msgstr ""
+
+#: styles/typography/sans-throughout.json
+msgctxt "Style variation name"
+msgid "Sans throughout"
+msgstr ""
+
+#: styles/typography/serif-headlines.json
+msgctxt "Style variation name"
+msgid "Serif headlines"
+msgstr ""
+
+#: styles/typography/serif-reading.json
+msgctxt "Style variation name"
+msgid "Serif reading text"
+msgstr ""
+
+#: styles/typography/serif-throughout.json
+msgctxt "Style variation name"
+msgid "Serif throughout"
+msgstr ""

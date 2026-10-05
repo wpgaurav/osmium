@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build clean WordPress.org and updater-enabled direct distributions."""
 import argparse
+from datetime import datetime
 import hashlib
 import json
 from pathlib import Path
@@ -8,6 +9,7 @@ import re
 import shutil
 import tempfile
 import zipfile
+from zoneinfo import ZoneInfo
 
 def header(source, name):
     match = re.search(r'^'+re.escape(name)+r':\s*(.+)$', source, re.M)
@@ -20,6 +22,8 @@ def main():
     parser.add_argument('--channel',choices=['wordpress-org','direct','all'],default='wordpress-org')
     parser.add_argument('--root',type=Path,default=Path(__file__).resolve().parents[1])
     args=parser.parse_args()
+    build_time=datetime.now(ZoneInfo('Asia/Kolkata'))
+    zip_time=build_time.timetuple()[:6]
     root=args.root.resolve(); source=root/'theme';slug=header((source/'style.css').read_text(),'Text Domain')
     style=(source/'style.css').read_text();version=header(style,'Version')
     assert re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*',slug)
@@ -49,7 +53,7 @@ def main():
             with zipfile.ZipFile(target,'w',zipfile.ZIP_DEFLATED,compresslevel=9) as archive:
                 for path in sorted(staged.rglob('*')):
                     if path.is_file():
-                        info=zipfile.ZipInfo(str(path.relative_to(staged.parent)),(2026,1,1,0,0,0))
+                        info=zipfile.ZipInfo(str(path.relative_to(staged.parent)),zip_time)
                         info.compress_type=zipfile.ZIP_DEFLATED; info.external_attr=0o100644<<16
                         archive.writestr(info,path.read_bytes())
             with zipfile.ZipFile(target) as archive:

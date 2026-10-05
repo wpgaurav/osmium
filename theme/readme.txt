@@ -4,7 +4,7 @@ Contributors: gauravtiwari
 Requires at least: 7.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.4.2
+Stable tag: 0.4.3
 License: GNU General Public License v2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Tags: blog, news, one-column, two-columns, right-sidebar, block-patterns, full-site-editing, style-variations, block-styles, custom-colors, custom-logo, custom-menu, editor-style, featured-images, full-width-template, threaded-comments, translation-ready, wide-blocks
@@ -20,7 +20,7 @@ The design lives in theme.json and the layout lives in patterns, so the theme sh
 What you get:
 
 * 22 templates built for long-form reading, with a content width tuned to about 65 characters a line. Six of them can be picked per post or page: a cover header, a split header, a sidebar, a wide page, a landing page, and a blank canvas
-* 128 patterns in eleven groups: openers, post lists, content sections, an article kit, a review kit, sidebar blocks, page layouts, full pages from four sample sites, starting layouts for new posts, headers, and footers
+* 138 bundled patterns: 128 available in the inserter across eleven groups (openers, post lists, content sections, an article kit, a review kit, sidebar blocks, page layouts, full pages from four sample sites, starting layouts for new posts, headers, and footers), plus 10 internal patterns used by the theme's templates
 * Full pages from four sample sites: an author's home and book page, a book review blog, a bookshop's home and staff picks, and a literary magazine. Pick one when you create a page, then change the words and pictures
 * A review kit for product and affiliate sites: verdicts, scores, pros and cons, spec and comparison tables, roundup picks, plan comparisons, and a disclosure note
 * Six designs, five extra color palettes, and four type presets. Every one uses the same two fonts and the same spacing, so switching never breaks a layout
@@ -65,11 +65,17 @@ Yes. Create a new post and open the pattern inserter. The Osmium: Post layouts g
 
 == Changelog ==
 
+= 0.4.3 =
+* Restore comments and the reply form in all six regular page templates.
+* Wrap long preformatted text, constrain classic image captions, and clear floated images.
+* Bundle the translation template and register the languages directory.
+
 = 0.4.2 =
 * The phone menu's full-screen sheet has its padding back, so the close button and the links no longer touch the edge of the screen.
+* Documented every bundled image and font with its copyright, license, source, and filename, including GPLv3 for the theme-created images and screenshot. Corrected the description to count all 138 bundled patterns.
 
 = 0.4.0 =
-* A new pattern group, Full Pages, with six complete pages from four sample sites: an author's home and book page, a book review blog, a bookshop's home and staff picks, and a literary magazine. That makes 128 patterns. The pages come with ten book covers, three magazine covers, and two shelf images, all bundled with the theme.
+* A new pattern group, Full Pages, with six complete pages from four sample sites: an author's home and book page, a book review blog, a bookshop's home and staff picks, and a literary magazine. That makes 138 bundled patterns, including 128 available in the inserter. The pages come with ten book covers, three magazine covers, and two shelf images, all bundled with the theme.
 * The Theme URI now points to the theme's page at gauravtiwari.org instead of the GitHub repository.
 
 = 0.3.1 =
@@ -96,28 +102,95 @@ Yes. Create a new post and open the pattern inserter. The Osmium: Post layouts g
 == Copyright ==
 
 Osmium WordPress Theme, (C) 2026 Gaurav Tiwari.
-Osmium is distributed under the terms of the GNU General Public License v2 or later.
+Osmium theme code is distributed under the terms of the GNU General Public License v2 or later.
+The bundled assets have their own licenses, listed below with every filename.
 
-This theme bundles the following third-party resources:
+Theme screenshot
+Copyright 2026 Gaurav Tiwari
+License: GNU General Public License v3.0 (GPL-3.0-only)
+License URL: https://www.gnu.org/licenses/gpl-3.0.html
+Source: Original 1200 x 900 capture of the Osmium theme front end, created by Gaurav Tiwari. It shows the theme design and bundled fonts and images credited below.
+Bundled license text: licenses/GPL-3.0.txt
+Files:
+- screenshot.png
 
 Valley Sans
 Copyright 2026 The Valley Sans Project Authors
 Designers: Niklas Ekholm, Lari Moro
 License: SIL Open Font License, Version 1.1
-License URL: https://scripts.sil.org/OFL
+License URL: https://openfontlicense.org
 Source: https://github.com/HelsinkiTypeStudio/valley-sans
 Bundled license text: assets/fonts/valley-sans-LICENSE.txt
-
-Pattern images
-Copyright 2026 Gaurav Tiwari
-License: GNU General Public License v2 or later
-License URL: http://www.gnu.org/licenses/gpl-2.0.html
-Source: generated for Osmium. Every image in assets/images was made for the theme: twelve abstract images, ten book covers, three magazine covers, and two bookshop shelves. The books, people, and publishers on them are fictional.
+Files:
+- assets/fonts/valley-sans-latin-ext.woff2
+- assets/fonts/valley-sans-latin.woff2
 
 Hedvig Letters Serif
 Copyright 2023 The Hedvig Letters Project Authors
 Designers: Kanon Foundry, Alexander Orn, Tor Weibull
 License: SIL Open Font License, Version 1.1
-License URL: https://scripts.sil.org/OFL
+License URL: https://openfontlicense.org
 Source: https://github.com/KanonFoundry/HedvigLetters
 Bundled license text: assets/fonts/hedvig-letters-serif-LICENSE.txt
+Files:
+- assets/fonts/hedvig-letters-serif-latin-ext.woff2
+- assets/fonts/hedvig-letters-serif-latin.woff2
+
+Abstract pattern images
+Copyright 2026 Gaurav Tiwari
+License: GNU General Public License v3.0 (GPL-3.0-only)
+License URL: https://www.gnu.org/licenses/gpl-3.0.html
+Source: Generated specifically for Osmium by Gaurav Tiwari; original abstract placeholder artwork.
+Bundled license text: licenses/GPL-3.0.txt
+Files:
+- assets/images/landscape-sand.webp
+- assets/images/landscape-slate.webp
+- assets/images/landscape-teal.webp
+- assets/images/portrait-clay.webp
+- assets/images/portrait-mist.webp
+- assets/images/portrait-rose.webp
+- assets/images/portrait-sage.webp
+- assets/images/square-sand.webp
+- assets/images/square-slate.webp
+- assets/images/square-teal.webp
+- assets/images/wide-dusk.webp
+- assets/images/wide-sage.webp
+
+Book covers
+Copyright 2026 Gaurav Tiwari
+License: GNU General Public License v3.0 (GPL-3.0-only)
+License URL: https://www.gnu.org/licenses/gpl-3.0.html
+Source: Generated specifically for Osmium by Gaurav Tiwari; the books, authors, and publishers shown are fictional.
+Bundled license text: licenses/GPL-3.0.txt
+Files:
+- assets/images/book-borrowed-hour.webp
+- assets/images/book-lighthouse-ledger.webp
+- assets/images/book-low-tide-letters.webp
+- assets/images/book-nine-lamps.webp
+- assets/images/book-orbit-small-things.webp
+- assets/images/book-paper-boats.webp
+- assets/images/book-quiet-engine.webp
+- assets/images/book-salt-orchard.webp
+- assets/images/book-salt-stone-kettle.webp
+- assets/images/book-winter-kitchen.webp
+
+Magazine covers
+Copyright 2026 Gaurav Tiwari
+License: GNU General Public License v3.0 (GPL-3.0-only)
+License URL: https://www.gnu.org/licenses/gpl-3.0.html
+Source: Generated specifically for Osmium by Gaurav Tiwari; the magazines and publishers shown are fictional.
+Bundled license text: licenses/GPL-3.0.txt
+Files:
+- assets/images/magazine-issue-10.webp
+- assets/images/magazine-issue-11.webp
+- assets/images/magazine-issue-12.webp
+
+Bookshop images
+Copyright 2026 Gaurav Tiwari
+License: GNU General Public License v3.0 (GPL-3.0-only)
+License URL: https://www.gnu.org/licenses/gpl-3.0.html
+Source: Generated specifically for Osmium by Gaurav Tiwari; the books and publishers shown are fictional.
+Bundled license text: licenses/GPL-3.0.txt
+Files:
+- assets/images/bookshop-shelf-soft.webp
+- assets/images/bookshop-shelf.webp

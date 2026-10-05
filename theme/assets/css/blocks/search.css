@@ -23,7 +23,7 @@
 }
 
 .wp-block-search .wp-block-search__button svg {
-	fill: currentColor;
+	fill: currentcolor;
 }
 
 /* An icon-only control still needs a 24px target at minimum (WCAG 2.5.8).

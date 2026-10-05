@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 if ( ! defined( 'OSMIUM_VERSION' ) ) {
 	$osmium_theme = wp_get_theme( 'osmium' );
-	define( 'OSMIUM_VERSION', $osmium_theme->get( 'Version' ) ? $osmium_theme->get( 'Version' ) : '0.1.0' );
+	define( 'OSMIUM_VERSION', $osmium_theme->get( 'Version' ) ? $osmium_theme->get( 'Version' ) : '0.4.3' );
 }
 
 /**
@@ -56,6 +56,16 @@ function osmium_editor_styles() {
 	add_editor_style( 'assets/css/editor.css' );
 }
 add_action( 'after_setup_theme', 'osmium_editor_styles' );
+
+/**
+ * Register the bundled translation directory alongside core language packs.
+ *
+ * @return void
+ */
+function osmium_load_textdomain() {
+	load_theme_textdomain( 'osmium', get_template_directory() . '/languages' );
+}
+add_action( 'after_setup_theme', 'osmium_load_textdomain' );
 
 /**
  * Register the theme's pattern categories.
@@ -206,6 +216,7 @@ function osmium_enqueue_block_styles() {
 		'core/navigation',
 		'core/search',
 		'core/comments',
+		'core/post-content',
 	);
 
 	foreach ( $blocks as $block ) {
