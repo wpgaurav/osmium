@@ -205,13 +205,66 @@ select:focus-visible {
 /* Print: drop the furniture, keep the article. */
 @media print {
 
-	.wp-block-template-part[class*="header"],
-	.wp-block-template-part[class*="footer"],
+	/* Template parts carry their area in the tag name, not in a class. */
+	header.wp-block-template-part,
+	footer.wp-block-template-part,
 	.wp-block-navigation,
 	.wp-block-search,
 	.wp-block-post-comments-form,
 	.skip-link {
 		display: none !important;
+	}
+
+	/* Browsers print without background colors by default, so a light text
+	   color meant for a dark background prints pale on white paper. That hits
+	   code blocks in every design and everything in the three dark designs.
+	   Paper gets dark ink: the palette's text colors turn dark, links and
+	   headings print black, and code keeps a light rule so it still reads as
+	   a block. */
+	:root {
+		--wp--preset--color--contrast: #000;
+		--wp--preset--color--contrast-2: #555;
+	}
+
+	body {
+		background: #fff !important;
+		color: #000 !important;
+	}
+
+	/* The dark section stops inverting, and buttons drop their fill, so black
+	   text never lands on a dark fill when background graphics are on. */
+	.is-style-dark {
+		background: none !important;
+		color: #000 !important;
+	}
+
+	.wp-element-button,
+	.wp-block-button__link {
+		background: none !important;
+	}
+
+	/* The [class] copy outranks core's palette color classes, which are
+	   !important too. */
+	a,
+	a[class] {
+		color: #000 !important;
+	}
+
+	.wp-block-code,
+	pre:not(.wp-block-verse) {
+		background: #fff !important;
+		border: 1px solid #ccc !important;
+		color: #000 !important;
+	}
+
+	.wp-block-code code {
+		background: none !important;
+		color: #000 !important;
+	}
+
+	:is(h1, h2, h3, h4, h5, h6),
+	:is(h1, h2, h3, h4, h5, h6)[class] {
+		color: #000 !important;
 	}
 
 	.wp-block-post-content a::after {
