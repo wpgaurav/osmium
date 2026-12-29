@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 if ( ! defined( 'OSMIUM_VERSION' ) ) {
 	$osmium_theme = wp_get_theme( 'osmium' );
-	define( 'OSMIUM_VERSION', $osmium_theme->get( 'Version' ) ? $osmium_theme->get( 'Version' ) : '0.4.3' );
+	define( 'OSMIUM_VERSION', $osmium_theme->get( 'Version' ) ? $osmium_theme->get( 'Version' ) : '0.4.4' );
 }
 
 /**

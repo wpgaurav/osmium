@@ -4,7 +4,7 @@ Contributors: gauravtiwari
 Requires at least: 7.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.4.3
+Stable tag: 0.4.4
 License: GNU General Public License v2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Tags: blog, news, one-column, two-columns, right-sidebar, block-patterns, full-site-editing, style-variations, block-styles, custom-colors, custom-logo, custom-menu, editor-style, featured-images, full-width-template, threaded-comments, translation-ready, wide-blocks
@@ -64,6 +64,10 @@ Yes. In the editor sidebar, open the Template setting. Posts can use Post with c
 Yes. Create a new post and open the pattern inserter. The Osmium: Post layouts group holds starting structures for a review, a roundup, a how-to guide, a comparison, an interview, a news post, and an essay.
 
 == Changelog ==
+
+= 0.4.4 =
+* Printed pages use dark text on white in every design, including code blocks, links, headings and the dark designs. Before, light text could print too pale to read.
+* The header and footer no longer print.
 
 = 0.4.3 =
 * Restore comments and the reply form in all six regular page templates.

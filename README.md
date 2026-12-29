@@ -6,7 +6,7 @@ A content-first WordPress block theme for writers, publishers, and review sites.
 
 Osmium is built for people who write for a living and sell through what they write. The design lives in `theme.json` and the layout lives in patterns, so the theme ships no JavaScript of its own and about 8 KB of CSS. Reading comes first: the article measure, the type scale, and the spacing rhythm got more attention than the homepage.
 
-Status: 0.4.3 prepared locally for WordPress.org submission.
+Status: 0.4.4 prepared locally for WordPress.org submission.
 
 ## Requirements
 
